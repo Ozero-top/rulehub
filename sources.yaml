@@ -1,0 +1,302 @@
+# =====================================================================
+# rulehub 上游与规则集映射
+# 专门为 gateway-dual-v2.yaml 的 rule-providers 服务
+#
+# upstream:
+#   meta = MetaCubeX/meta-rules-dat  meta 分支（geo/geosite/*.yaml、geo/geoip/*.yaml）
+#   os   = 666OS/rules               release 分支（mihomo/*.txt）
+#   ld   = liandu2024/clash          main 分支（list/*.list）
+#
+# 每个 set 的 sources 会取并集，随后归一化 + 去重 + 后缀/CIDR 剪枝
+# 输出：dist/<slug>.list（classical 文本，IP 类为 ipcidr）
+# =====================================================================
+
+upstreams:
+  meta:
+    base: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo"
+    repo: "https://github.com/MetaCubeX/meta-rules-dat.git"
+    branch: "meta"
+  os:
+    base: "https://raw.githubusercontent.com/666OS/rules/release/mihomo"
+    repo: "https://github.com/666OS/rules.git"
+    branch: "release"
+  ld:
+    base: "https://raw.githubusercontent.com/liandu2024/clash/main/list"
+    repo: "https://github.com/liandu2024/clash.git"
+    branch: "main"
+
+sets:
+  "TEST / Domain":
+    slug: test
+    sources:
+      - {up: meta, path: geosite/connectivity-check.yaml}
+      - {up: os, path: Speedtest.txt}
+
+  "ChatGPT / Domain":
+    slug: chatgpt
+    sources:
+      - {up: meta, path: geosite/openai.yaml}
+      - {up: os, path: OpenAI.txt}
+
+  "Claude / Domain":
+    slug: claude
+    sources:
+      - {up: meta, path: geosite/anthropic.yaml}
+      - {up: os, path: Claude.txt}
+
+  "Meta AI / Domain":
+    slug: meta-ai
+    sources:
+      - {up: meta, path: geosite/meta-ai.yaml}
+
+  "Perplexity / Domain":
+    slug: perplexity
+    sources:
+      - {up: meta, path: geosite/perplexity.yaml}
+
+  "Copilot / Domain":
+    slug: copilot
+    sources:
+      - {up: meta, path: geosite/github-copilot.yaml}
+
+  "Gemini / Domain":
+    slug: gemini
+    sources:
+      - {up: meta, path: geosite/google-gemini.yaml}
+      - {up: os, path: Gemini.txt}
+
+  "GitHub / Domain":
+    slug: github
+    sources:
+      - {up: meta, path: geosite/github.yaml}
+      - {up: os, path: GitHub.txt}
+
+  "Telegram / Domain":
+    slug: telegram
+    sources:
+      - {up: meta, path: geosite/telegram.yaml}
+      - {up: os, path: Telegram.txt}
+
+  "Telegram / IP":
+    slug: telegram-ip
+    sources:
+      - {up: meta, path: geoip/telegram.yaml}
+
+  "Twitter / Domain":
+    slug: twitter
+    sources:
+      - {up: meta, path: geosite/x.yaml}
+      - {up: os, path: Twitter.txt}
+
+  "WhatsApp / Domain":
+    slug: whatsapp
+    sources:
+      - {up: meta, path: geosite/whatsapp.yaml}
+
+  "Facebook / Domain":
+    slug: facebook
+    sources:
+      - {up: meta, path: geosite/facebook.yaml}
+      - {up: os, path: Facebook.txt}
+
+  "Amazon / Domain":
+    slug: amazon
+    sources:
+      - {up: meta, path: geosite/amazon.yaml}
+
+  "Apple-CN / Domain":
+    slug: apple-cn
+    sources:
+      - {up: meta, path: geosite/apple-cn.yaml}
+      - {up: os, path: AppleCN.txt}
+
+  "Apple / Domain":
+    slug: apple
+    sources:
+      - {up: meta, path: geosite/apple.yaml}
+      - {up: os, path: Apple.txt}
+
+  "Microsoft / Domain":
+    slug: microsoft
+    sources:
+      - {up: meta, path: geosite/microsoft.yaml}
+      - {up: os, path: Microsoft.txt}
+      - {up: os, path: OneDrive.txt}
+
+  "OKX / Domain":
+    slug: okx
+    sources:
+      - {up: meta, path: geosite/okx.yaml}
+      - {up: os, path: Crypto.txt}
+
+  "Bybit / Domain":
+    slug: bybit
+    sources:
+      - {up: meta, path: geosite/bybit.yaml}
+      - {up: os, path: Bybit.txt}
+
+  "Binance / Domain":
+    slug: binance
+    sources:
+      - {up: meta, path: geosite/binance.yaml}
+
+  "TikTok / Domain":
+    slug: tiktok
+    sources:
+      - {up: meta, path: geosite/tiktok.yaml}
+      - {up: os, path: TikTok.txt}
+
+  "Netflix / Domain":
+    slug: netflix
+    sources:
+      - {up: meta, path: geosite/netflix.yaml}
+      - {up: os, path: Netflix.txt}
+
+  "Netflix / IP":
+    slug: netflix-ip
+    sources:
+      - {up: meta, path: geoip/netflix.yaml}
+
+  "Disney / Domain":
+    slug: disney
+    sources:
+      - {up: meta, path: geosite/disney.yaml}
+      - {up: os, path: Disney.txt}
+
+  "HBO / Domain":
+    slug: hbo
+    sources:
+      - {up: meta, path: geosite/hbo.yaml}
+      - {up: os, path: HBO.txt}
+
+  "Spotify / Domain":
+    slug: spotify
+    sources:
+      - {up: meta, path: geosite/spotify.yaml}
+      - {up: os, path: Spotify.txt}
+
+  "Steam / Domain":
+    slug: steam
+    sources:
+      - {up: meta, path: geosite/steam.yaml}
+
+  "Epic / Domain":
+    slug: epic
+    sources:
+      - {up: meta, path: geosite/epicgames.yaml}
+
+  "EA / Domain":
+    slug: ea
+    sources:
+      - {up: meta, path: geosite/ea.yaml}
+
+  "Blizzard / Domain":
+    slug: blizzard
+    sources:
+      - {up: meta, path: geosite/blizzard.yaml}
+
+  "UBI / Domain":
+    slug: ubi
+    sources:
+      - {up: meta, path: geosite/ubisoft.yaml}
+
+  "PlayStation / Domain":
+    slug: playstation
+    sources:
+      - {up: meta, path: geosite/playstation.yaml}
+
+  "Nintend / Domain":
+    slug: nintendo
+    sources:
+      - {up: meta, path: geosite/nintendo.yaml}
+
+  # 代理优先（置于 China 之前）：只保留 liandu 的精简清单，
+  # 不并入 666OS 的 2.3 万条 Proxy，避免把国内域名误判为代理。
+  "Proxy / Domain":
+    slug: proxy
+    sources:
+      - {up: ld, path: Proxy.list}
+
+  # 非 CN 兜底：合并两边的“国外”清单，去重后约 3~4 万条
+  "Globe / Domain":
+    slug: globe
+    sources:
+      - {up: meta, path: geosite/geolocation-!cn.yaml}
+      - {up: os, path: Proxy.txt}
+
+  "Block / Domain":
+    slug: block
+    sources:
+      - {up: meta, path: geosite/category-ads-all.yaml}
+      - {up: os, path: Advertising.txt}
+      - {up: os, path: Tracking.txt}
+
+  "Nvidia / Domain":
+    slug: nvidia
+    sources:
+      - {up: meta, path: geosite/nvidia.yaml}
+
+  "Reddit / Domain":
+    slug: reddit
+    sources:
+      - {up: meta, path: geosite/reddit.yaml}
+
+  "Groq / Domain":
+    slug: groq
+    sources:
+      - {up: meta, path: geosite/groq.yaml}
+
+  "Grok / Domain":
+    slug: grok
+    sources:
+      - {up: meta, path: geosite/xai.yaml}
+
+  "Direct / Domain":
+    slug: direct
+    sources:
+      - {up: ld, path: Direct.list}
+      - {up: os, path: Direct.txt}
+
+  "Private / Domain":
+    slug: private
+    sources:
+      - {up: meta, path: geosite/private.yaml}
+      - {up: os, path: Private.txt}
+
+  "China / Domain":
+    slug: china
+    sources:
+      - {up: meta, path: geosite/cn.yaml}
+      - {up: os, path: China.txt}
+
+  "China / IP":
+    slug: china-ip
+    sources:
+      - {up: meta, path: geoip/cn.yaml}
+
+  "Bank-CN / Domain":
+    slug: bank-cn
+    sources:
+      - {up: meta, path: geosite/category-bank-cn.yaml}
+
+  "Youtube / Domain":
+    slug: youtube
+    sources:
+      - {up: meta, path: geosite/youtube.yaml}
+      - {up: os, path: YouTube.txt}
+
+  "Google / Domain":
+    slug: google
+    sources:
+      - {up: meta, path: geosite/google.yaml}
+      - {up: os, path: Google.txt}
+
+  "Google / IP":
+    slug: google-ip
+    sources:
+      - {up: meta, path: geoip/google.yaml}
+
+  "BiliBili / Domain":
+    slug: bilibili
+    sources:
+      - {up: meta, path: geosite/bilibili.yaml}
