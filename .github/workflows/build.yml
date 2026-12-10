@@ -1,0 +1,44 @@
+name: build-rules
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # 每天 03:00 UTC（北京时间 11:00），即每 24 小时自动更新一次
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-rules
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install pyyaml
+
+      - name: Build rule sets
+        run: python scripts/build.py --base-url "https://raw.githubusercontent.com/${{ github.repository }}/main/dist"
+
+      - name: Commit changes
+        run: |
+          git config user.name "rulehub-bot"
+          git config user.email "rulehub-bot@users.noreply.github.com"
+          git add dist
+          if git diff --cached --quiet; then
+            echo "上游无变化，跳过提交"
+          else
+            git commit -m "chore: rebuild $(date -u +%Y-%m-%d)"
+            git push
+          fi
