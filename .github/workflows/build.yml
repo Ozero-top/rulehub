@@ -29,7 +29,7 @@ jobs:
         run: pip install pyyaml
 
       - name: Build rule sets
-        run: python scripts/build.py --base-url "https://raw.githubusercontent.com/${{ github.repository }}/main/dist"
+        run: python scripts/build.py --base-url "https://cdn.jsdelivr.net/gh/${{ github.repository }}@main/dist"
 
       - name: Commit changes
         run: |

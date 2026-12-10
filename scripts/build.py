@@ -3,12 +3,12 @@
 """
 rulehub 构建脚本
 
-拉取三个上游的规则文本 -> 归一化 -> 按 gateway-dual-v2.yaml 的规则集分类合并
+拉取三个上游的规则文本 -> 归一化 -> 按 profile-gateway-dual.yaml 的规则集分类合并
 -> 集合内去重（后缀包含剪枝、CIDR 合并）-> 输出 dist/*.list + 清单
 
 用法:
     python scripts/build.py
-    python scripts/build.py --base-url https://raw.githubusercontent.com/OWNER/REPO/main/dist
+    python scripts/build.py --base-url https://cdn.jsdelivr.net/gh/OWNER/REPO@main/dist
 """
 
 import argparse
@@ -29,7 +29,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 CACHE = ROOT / ".cache"
-DEFAULT_BASE = "https://raw.githubusercontent.com/OWNER/REPO/main/dist"
+DEFAULT_BASE = "https://cdn.jsdelivr.net/gh/OWNER/REPO@main/dist"
 
 DOMAIN_RE = re.compile(r"^[a-z0-9_]([a-z0-9_-]*[a-z0-9_])?(\.[a-z0-9_]([a-z0-9_-]*[a-z0-9_])?)*$")
 
@@ -262,7 +262,7 @@ def main():
     }
 
     providers = [
-        "# 自动生成：替换 gateway-dual-v2.yaml 中的 rule-providers 段",
+        "# 自动生成：替换 profile-gateway-dual.yaml 中的 rule-providers 段",
         "# 所有集合均为 format: text，无需 mrs 内核支持",
         "rule-providers:",
     ]

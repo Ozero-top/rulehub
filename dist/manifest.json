@@ -1,5 +1,5 @@
 {
-  "base_url": "https://raw.githubusercontent.com/Ozero-top/rulehub/main/dist",
+  "base_url": "https://cdn.jsdelivr.net/gh/Ozero-top/rulehub@main/dist",
   "upstreams": {
     "meta": "8461da715c5570fd691cd5467cc3b19718ff2cae",
     "os": "fb1cbf48e91256e49e969d7b0390f3f405f10bc7",
