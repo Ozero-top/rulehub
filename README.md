@@ -93,3 +93,20 @@ python scripts/build.py
 
 首次运行会在 `.cache/` 缓存上游文件（已 gitignore）；加 `--no-cache` 强制重新下载。
 生成结果只写入本仓库的 `dist/`，不会触碰 `OpenClash-Config`。
+
+## 致谢
+
+本仓库的规则全部来自以下上游项目，感谢各位作者的长期维护：
+
+- [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat)：提供 geosite / geoip 规则数据
+- [666OS/rules](https://github.com/666OS/rules)：提供 mihomo 文本规则
+- [liandu2024/clash](https://github.com/liandu2024/clash)：提供 list 规则清单
+
+同时感谢以下项目与服务：
+
+- [Mihomo](https://github.com/MetaCubeX/mihomo)：配置所依赖的内核
+- [OpenClash](https://github.com/vernesong/OpenClash)：配置的运行环境
+- [jsDelivr](https://www.jsdelivr.com)：提供国内可用的 CDN 加速
+- [Zephyruso/zashboard](https://github.com/Zephyruso/zashboard)：配套面板主题
+
+规则版权归各上游作者所有，本仓库仅做归一化、去重与格式转换，未对规则内容作额外主张。
