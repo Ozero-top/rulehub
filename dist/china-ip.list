@@ -1,6 +1,5 @@
 # RULEHUB: China / IP
 # behavior: ipcidr
-# generated: 2026-12-10T07:07:05Z
 # sources: meta:geoip/cn.yaml
 # count: 5402
 

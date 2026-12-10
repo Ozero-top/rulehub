@@ -1,6 +1,5 @@
 # RULEHUB: Google / IP
 # behavior: ipcidr
-# generated: 2026-12-10T07:07:05Z
 # sources: meta:geoip/google.yaml
 # count: 6788
 

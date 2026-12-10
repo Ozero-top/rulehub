@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-10T07:06:58Z",
   "base_url": "https://raw.githubusercontent.com/Ozero-top/rulehub/main/dist",
   "upstreams": {
     "meta": "8461da715c5570fd691cd5467cc3b19718ff2cae",
-    "os": "19f71fa3f7c81ec32e9ed881e747d7855455a45c",
+    "os": "fb1cbf48e91256e49e969d7b0390f3f405f10bc7",
     "ld": "681d30136e2d9b79fc93d310638cb7eca1e236e9"
   },
   "sets": {
@@ -19,7 +18,7 @@
         "ipv6": 0,
         "total": 622
       },
-      "sha256": "4efe47aa808388418ec452f1096ddaa4749a6114f9b31d3a36359385af190623",
+      "sha256": "dbfe9d88e804d62c2d000c6568902cd35f2c459289f91d690fc941e4b7e3d9d5",
       "sources": [
         "meta:geosite/connectivity-check.yaml",
         "os:Speedtest.txt"
@@ -37,7 +36,7 @@
         "ipv6": 0,
         "total": 42
       },
-      "sha256": "fe062b17c8ab695883479566c3ea3aa82414207a639a53c49475b18bb0022189",
+      "sha256": "30b800db787ce8e1b8c3d17835acbf41b7d362bdb915f18c74774aa648a32ed9",
       "sources": [
         "meta:geosite/openai.yaml",
         "os:OpenAI.txt"
@@ -55,7 +54,7 @@
         "ipv6": 0,
         "total": 22
       },
-      "sha256": "e16eebe342021f6acea8b43abe60684d8fa9eeec3a42d8471a25c1d026932e75",
+      "sha256": "f5cddcb9826bc917a59be523fc100011fa762ec7bcc1480d1fc049f772c6ad90",
       "sources": [
         "meta:geosite/anthropic.yaml",
         "os:Claude.txt"
@@ -73,7 +72,7 @@
         "ipv6": 0,
         "total": 8
       },
-      "sha256": "63ecaa069613aefff6275d565f95e4188de80d8b9d424b83d5c525bbe85c4d51",
+      "sha256": "21ddfe1da53ced4c9a779e769a049c7415b22d563a1eafff921cebce23ff9a51",
       "sources": [
         "meta:geosite/meta-ai.yaml"
       ]
@@ -90,7 +89,7 @@
         "ipv6": 0,
         "total": 5
       },
-      "sha256": "63395e666f5be21e7601d7e198de12581952f5b4fa1cf26edd11ef72fbda48e0",
+      "sha256": "23042ff24b67e6b4c1e8b194d54e7fb6e23a65646feb981613b10769f14feabd",
       "sources": [
         "meta:geosite/perplexity.yaml"
       ]
@@ -107,7 +106,7 @@
         "ipv6": 0,
         "total": 7
       },
-      "sha256": "8473fe9b9b7bc9d0eb8a5674a700e2a8efca2fddd7b263a4817b678239d199f5",
+      "sha256": "a05312ae12907a0fa8a6c78fa6f2d37764af729b1fa5254143b2336a95bdd0f8",
       "sources": [
         "meta:geosite/github-copilot.yaml"
       ]
@@ -124,7 +123,7 @@
         "ipv6": 0,
         "total": 54
       },
-      "sha256": "5cca3cbbad11e5b9e7e0af2602863471bb5b08f5acafed3de78f98e89397b219",
+      "sha256": "072f1dce1330977ef306798743571ca8f10372c81121e70064a5906519e25d8e",
       "sources": [
         "meta:geosite/google-gemini.yaml",
         "os:Gemini.txt"
@@ -142,7 +141,7 @@
         "ipv6": 0,
         "total": 61
       },
-      "sha256": "745617c27752e269f1041e08cd1543b9317fe3ecdd8435869c9c791c3a0c0a77",
+      "sha256": "ae44c65fd04d7e351d2471b4f5db181a52ffa335dbcd9d5b8b9a0212c1cddd0f",
       "sources": [
         "meta:geosite/github.yaml",
         "os:GitHub.txt"
@@ -160,7 +159,7 @@
         "ipv6": 4,
         "total": 53
       },
-      "sha256": "437046d785512f77a7d2daf55d0b051daee7bcbcc11ec1bfd4a106987bd34009",
+      "sha256": "4df2136f7cbc629514b8491ff1c7b9966df6a9611e93b8debb88dc32e86aab98",
       "sources": [
         "meta:geosite/telegram.yaml",
         "os:Telegram.txt"
@@ -178,7 +177,7 @@
         "ipv6": 4,
         "total": 12
       },
-      "sha256": "796650023a5f79ca2dd9ac495f3649568c6dcafba7a4580bd3cf89c72aed7340",
+      "sha256": "8c3d2cd767b4b1b5d794caee05bcf91b61e8f7423645094aaceb3fe057f95aad",
       "sources": [
         "meta:geoip/telegram.yaml"
       ]
@@ -195,7 +194,7 @@
         "ipv6": 0,
         "total": 29
       },
-      "sha256": "9e4edd365239f4d735514ca22a71773fc866784023aa4510bf9d082cfa499582",
+      "sha256": "cb55ce160b55788dfd5f73633d53b35cda0aa26ce64ad07d89890dfb70616b8b",
       "sources": [
         "meta:geosite/x.yaml",
         "os:Twitter.txt"
@@ -213,7 +212,7 @@
         "ipv6": 0,
         "total": 11
       },
-      "sha256": "577aca986c396c7128ef9b38a911b8de050ede5cee5c7657f02d7139a3885adc",
+      "sha256": "b073a1b9d7777838df4af6d2d050d469f34a9e94993d2bbb430dfdb066ccb243",
       "sources": [
         "meta:geosite/whatsapp.yaml"
       ]
@@ -230,7 +229,7 @@
         "ipv6": 44,
         "total": 592
       },
-      "sha256": "633c20f30802a7753a3dbaa14baa38a0ad43b8fcce049bbb2bfb221905f78994",
+      "sha256": "79d68dd19d12e80128b7561ce8205faf9a6f6c515b5ab856e995b8e5fd3c4e92",
       "sources": [
         "meta:geosite/facebook.yaml",
         "os:Facebook.txt"
@@ -248,7 +247,7 @@
         "ipv6": 0,
         "total": 235
       },
-      "sha256": "0db5501550c5207598d7712776bf2e0ec0025f550ac1a92594da65ed5f9ad01a",
+      "sha256": "76e4f32b9f1a8f2257da0d9c881902dcaf3356f4c8ea8b69fc73df81441b185f",
       "sources": [
         "meta:geosite/amazon.yaml"
       ]
@@ -265,7 +264,7 @@
         "ipv6": 0,
         "total": 163
       },
-      "sha256": "52b8414a43f2c737722eddf4446a32d4b41f3a47067e4010cc66cfa7cc9ee179",
+      "sha256": "73e839f7ad80d63d94cbb99bf03f1cf360f98bc8cc8936bdad639aab243128be",
       "sources": [
         "meta:geosite/apple-cn.yaml",
         "os:AppleCN.txt"
@@ -283,7 +282,7 @@
         "ipv6": 0,
         "total": 1456
       },
-      "sha256": "5719c78dbac355320aa03cfa7c3354832996a01fe1ebf698a51a8b9ce2f5ebbf",
+      "sha256": "9a7b91cd80ffe2a3bc5b08dd4d6ed423f4c41c5883178ad3f7bbd741c3199a7f",
       "sources": [
         "meta:geosite/apple.yaml",
         "os:Apple.txt"
@@ -301,7 +300,7 @@
         "ipv6": 0,
         "total": 651
       },
-      "sha256": "c1f55d70743cf38b1142d6c410a92365e3bdc4040da003c9aa9ff59d42503c69",
+      "sha256": "780bdb4a7b663451797c05748ee4e746790271cf90ca8518c757abb20b3d080c",
       "sources": [
         "meta:geosite/microsoft.yaml",
         "os:Microsoft.txt",
@@ -320,7 +319,7 @@
         "ipv6": 0,
         "total": 418
       },
-      "sha256": "597083aafea9f7f32b16bca12563b2cf88d5795ab99e035cbbf76485a19c2e14",
+      "sha256": "5321d8159035215a70b606f90421740de2a89de3740bbc53f74f4d777068a0e6",
       "sources": [
         "meta:geosite/okx.yaml",
         "os:Crypto.txt"
@@ -338,7 +337,7 @@
         "ipv6": 0,
         "total": 22
       },
-      "sha256": "b538859e3024225a3246d61f3d51dd1daba43fe0ee68a933cab6e1c13c471ed3",
+      "sha256": "ac444168be7d0b3df58bd22bb938b225f664f93362de975f83edb30ebc6c8317",
       "sources": [
         "meta:geosite/bybit.yaml",
         "os:Bybit.txt"
@@ -356,7 +355,7 @@
         "ipv6": 0,
         "total": 45
       },
-      "sha256": "a57c0107c1df3d21b5239a167ecf6c85c2788f1ae54a8f9719cafbe3cebdb73e",
+      "sha256": "c88f7bbdff522d1d9f53d2a717616eac52ced8c1f09e9d28a57d860b562aa397",
       "sources": [
         "meta:geosite/binance.yaml"
       ]
@@ -373,7 +372,7 @@
         "ipv6": 0,
         "total": 40
       },
-      "sha256": "d2aee118784004ed9cad0e6726451a8af3578c5b0d38d696030ef7ff55c828a3",
+      "sha256": "9ddd0809ffd8bc3c825270a458095817e37c68f918e073c800fa55103fbcccb9",
       "sources": [
         "meta:geosite/tiktok.yaml",
         "os:TikTok.txt"
@@ -391,7 +390,7 @@
         "ipv6": 86,
         "total": 147
       },
-      "sha256": "e3af592a72ac37e2938221ac1651cdede1cc2fdfe1c56dc3b783c1ee665f8a4f",
+      "sha256": "0c092c60dceec5668053550180dbfff5d5079b99fb83de396a41ad004f93d7ee",
       "sources": [
         "meta:geosite/netflix.yaml",
         "os:Netflix.txt"
@@ -409,7 +408,7 @@
         "ipv6": 86,
         "total": 122
       },
-      "sha256": "6e1e71044df2402ff7809341a066c7fa273872f6dcdb38034049f0d926cd8f59",
+      "sha256": "f9ea34ed13d059d235309d553229476aea0ea322122a0fe60a888f0d936941d3",
       "sources": [
         "meta:geoip/netflix.yaml"
       ]
@@ -426,7 +425,7 @@
         "ipv6": 0,
         "total": 226
       },
-      "sha256": "3a4f724c5f32ca15d597d8d4e1b121c1bc3dcb4137a9ae40453e76137fa2a83e",
+      "sha256": "f7d2d8080ed9efd7d5f96b7547f30fdfab099f50d30e266c101f8f937da0b648",
       "sources": [
         "meta:geosite/disney.yaml",
         "os:Disney.txt"
@@ -444,7 +443,7 @@
         "ipv6": 0,
         "total": 67
       },
-      "sha256": "5e9ed4a96c42fb59e0171608159016fa56d63522f8d90263cf52aa13ce62ae0d",
+      "sha256": "63a5a47f9db0471b2391fcc817b51e8cbb84ad7a59e09ced0e50e4a1fefae809",
       "sources": [
         "meta:geosite/hbo.yaml",
         "os:HBO.txt"
@@ -462,7 +461,7 @@
         "ipv6": 0,
         "total": 26
       },
-      "sha256": "f190de273fcca478ced8a4cb7fa1e6d996db8863aef40d94544276f5d10c9e98",
+      "sha256": "3f57c8cc6ca5adb41c31e6eddc7ed51f5a4651bf7c2bb46d6daba9a500ab82a2",
       "sources": [
         "meta:geosite/spotify.yaml",
         "os:Spotify.txt"
@@ -480,7 +479,7 @@
         "ipv6": 0,
         "total": 60
       },
-      "sha256": "69b8fd65e904e926efba7f0a343fa06eb33cebd8e6646d63f70e309321887a85",
+      "sha256": "287cd0177977e5e1da7c39f510dbe44dae77a8e44d9fd8906028812b5aaa2ec3",
       "sources": [
         "meta:geosite/steam.yaml"
       ]
@@ -497,7 +496,7 @@
         "ipv6": 0,
         "total": 30
       },
-      "sha256": "c40b1ca8740dfd6334c2e362aaf268f425fc79b56c660b319f8379cfad513036",
+      "sha256": "ddc00b0987383e5fbcbb7b35337a961aad25d902bd2beb663434950a8885df8c",
       "sources": [
         "meta:geosite/epicgames.yaml"
       ]
@@ -514,7 +513,7 @@
         "ipv6": 0,
         "total": 163
       },
-      "sha256": "8b5bbb1686e21967d4e441744dbb7c398a69230f885953be6e52babc8e9c9cac",
+      "sha256": "6cf619ef8686e25f31ca298c98c9398b8e469ea817e445e1374d1ee90cb72d82",
       "sources": [
         "meta:geosite/ea.yaml"
       ]
@@ -531,7 +530,7 @@
         "ipv6": 0,
         "total": 25
       },
-      "sha256": "27ec8dcf30c0dd41f062cad8712c8bc08f468c7ac64d5acfcfd29a62ad1d669d",
+      "sha256": "c68e053517ebe458b5d7d165a35fd0f0ba45dc26ca08570f65eb1a1e302ed0ea",
       "sources": [
         "meta:geosite/blizzard.yaml"
       ]
@@ -548,7 +547,7 @@
         "ipv6": 0,
         "total": 31
       },
-      "sha256": "6c2cc358b7caf15db448333f07bd146a800edb2b7fe92ee8926cd94bffc88e20",
+      "sha256": "3c60b406560918394fd06168deb64e9a933b0533a2b52b42ff94319ccc7f0ae2",
       "sources": [
         "meta:geosite/ubisoft.yaml"
       ]
@@ -565,7 +564,7 @@
         "ipv6": 0,
         "total": 5
       },
-      "sha256": "6541017127bb153f41c9f2212d28ff7bea9d766e5951baa53cf98ee380760f50",
+      "sha256": "101f8e9a4396b82f09fa5459893b3d37b84948c66ae23c2daebc45936391c78d",
       "sources": [
         "meta:geosite/playstation.yaml"
       ]
@@ -582,7 +581,7 @@
         "ipv6": 0,
         "total": 124
       },
-      "sha256": "f9c7efcc9a5dc42a6b9f6c29888a5a1c0fb26f34a90588c60e84bee2f5029d60",
+      "sha256": "0cb812ab858de09a6d3e88f2905cbfe43f447642f951f68065829f00a3b97881",
       "sources": [
         "meta:geosite/nintendo.yaml"
       ]
@@ -599,7 +598,7 @@
         "ipv6": 0,
         "total": 295
       },
-      "sha256": "216ea8f6615977892080bcacc2907522067f230e6972bbe75d7c7d2eed291ffd",
+      "sha256": "db13ac9f28989b9388f22f185749f8911551e39d49997f8b375c211879109b37",
       "sources": [
         "ld:Proxy.list"
       ]
@@ -616,7 +615,7 @@
         "ipv6": 4,
         "total": 24611
       },
-      "sha256": "b048cdc37ec873382846609866fa748b5826d9386ad36e24d95fb4fafaabf4d9",
+      "sha256": "2f99ca1ce0561562b060b31dfa55b42500e45c7ff9c8ec9c63152607c42c3757",
       "sources": [
         "meta:geosite/geolocation-!cn.yaml",
         "os:Proxy.txt"
@@ -634,7 +633,7 @@
         "ipv6": 0,
         "total": 1651
       },
-      "sha256": "20ff2ec806cf9acf32c2cf2a469571f42c0ac22c0574eb1fa51cae89d743f723",
+      "sha256": "3247b0137b530796bbb9cc15c6925e88e59caaf188666faf15b674b746038d2a",
       "sources": [
         "meta:geosite/category-ads-all.yaml",
         "os:Advertising.txt",
@@ -653,7 +652,7 @@
         "ipv6": 0,
         "total": 65
       },
-      "sha256": "1cb30b5df7727ffc088cbc1c373a385f3a4cc7e8330f7016f8c28e9a35518332",
+      "sha256": "9ac1f6c777c10bdb2ed0d5aabb7d9bb75adebbcc2b2baa7cc35ae5b6c6f5fe01",
       "sources": [
         "meta:geosite/nvidia.yaml"
       ]
@@ -670,7 +669,7 @@
         "ipv6": 0,
         "total": 12
       },
-      "sha256": "455bade0c1275c94691a4b501a6cf8224329171c6001bf308f50540254d204ba",
+      "sha256": "63422d7e7188a979690196e5e89c5ea233c6fad14dd086e32d0f96e77e7e3204",
       "sources": [
         "meta:geosite/reddit.yaml"
       ]
@@ -687,7 +686,7 @@
         "ipv6": 0,
         "total": 1
       },
-      "sha256": "0bacb63cd1752d4913702aeec1f1f173248a1bae29e38258721a39a087d493b4",
+      "sha256": "249d1d890178cb64a0b0c79fca6cc5b7664b3026c03dc2b56ab61cda5ace0a65",
       "sources": [
         "meta:geosite/groq.yaml"
       ]
@@ -704,7 +703,7 @@
         "ipv6": 0,
         "total": 5
       },
-      "sha256": "f0fc1331bdacfc93f9c5f0c507159c0efce777b5679b56206368b7aceed6ba9a",
+      "sha256": "e35066fbc7457728b978cffbfb266ca471f6b07f4faaa7c9e6e6bf28ad83b9fd",
       "sources": [
         "meta:geosite/xai.yaml"
       ]
@@ -721,7 +720,7 @@
         "ipv6": 0,
         "total": 595
       },
-      "sha256": "a26d8d41a1b80668fdb870ac56c14af0a58655d98a4aeca220817b4314fa1e88",
+      "sha256": "d4a3cd71c658757a640f9d2e00bc7106459ef889e7d45618b5a718847c7b5263",
       "sources": [
         "ld:Direct.list",
         "os:Direct.txt"
@@ -739,7 +738,7 @@
         "ipv6": 12,
         "total": 231
       },
-      "sha256": "3ccddd9cc29221e0713d9298ca06dadbd8ee8fef13c3ad0664f37b1c8ddfea73",
+      "sha256": "7f667fdd6398d10f4f511afc628e6907f3ff6b16c90d66068ecc009d9e2f25cd",
       "sources": [
         "meta:geosite/private.yaml",
         "os:Private.txt"
@@ -757,7 +756,7 @@
         "ipv6": 1269,
         "total": 115766
       },
-      "sha256": "36015262ef1f9f87d0fd33996e207d7b7833aa79441480b8f3baac9db03fef78",
+      "sha256": "5de45ca5b011e86e24dd0476d4c7bc62687d99590fc3e7764a58fe26c49a88a2",
       "sources": [
         "meta:geosite/cn.yaml",
         "os:China.txt"
@@ -775,7 +774,7 @@
         "ipv6": 1269,
         "total": 5402
       },
-      "sha256": "7a500a7f5e20bc06960393d0fb4a0a5d35f2a4a45db3c621c3b41363abe76ea5",
+      "sha256": "b1bf07fd973bd49d593bd8eab92fd730dbbc2cb236c0747cb77054590a13b826",
       "sources": [
         "meta:geoip/cn.yaml"
       ]
@@ -792,7 +791,7 @@
         "ipv6": 0,
         "total": 60
       },
-      "sha256": "23d72c48954ae66798dff16a6c3cc2e83d0677ef3ac5f4ac610ff2cf2d3731fb",
+      "sha256": "8fb5186565ce426f31c57610793ac6f1463cc97b23e4194df1d22bbc83556a76",
       "sources": [
         "meta:geosite/category-bank-cn.yaml"
       ]
@@ -809,7 +808,7 @@
         "ipv6": 0,
         "total": 179
       },
-      "sha256": "0a060fcb9cd2021fabb4ae153a4e12f869f9951eb9b15f8f20b4ad95cf2f5e60",
+      "sha256": "e53d6e8a21378cb83914eb449ba9f9b31c434ac4f06f8fe1b2d993120bd8edcb",
       "sources": [
         "meta:geosite/youtube.yaml",
         "os:YouTube.txt"
@@ -827,7 +826,7 @@
         "ipv6": 3762,
         "total": 7642
       },
-      "sha256": "a7de9efcb88d0ea699a17d763300518ec19fa5474a7fd480ee2cfe9c820c8adb",
+      "sha256": "0f6f0930db19977a0d7d4fe9e8057f45e8d072e4f0f377f69f21754e132ed880",
       "sources": [
         "meta:geosite/google.yaml",
         "os:Google.txt"
@@ -845,7 +844,7 @@
         "ipv6": 3762,
         "total": 6788
       },
-      "sha256": "5b3aab8e24e15b924c72c3fbe8e7b2e0f40dc3d4f01744e13577d22da659f049",
+      "sha256": "5ea2d80c9780676edca50f019718ddfce2be05945ffca775701f97804bbfff99",
       "sources": [
         "meta:geoip/google.yaml"
       ]
@@ -862,9 +861,60 @@
         "ipv6": 0,
         "total": 53
       },
-      "sha256": "ddab47b98ca6109866c458a2f2348001015359db228affec1df1a902baa7effa",
+      "sha256": "c1b5c7ac89ab251745085a82d01dcc26394e8bda2c6b7fd2dac54099cfc3b783",
       "sources": [
         "meta:geosite/bilibili.yaml"
+      ]
+    },
+    "Apple-Custome / Domain": {
+      "slug": "apple-custome",
+      "behavior": "classical",
+      "file": "dist/apple-custome.list",
+      "count": {
+        "domain": 0,
+        "suffix": 10,
+        "keyword": 1,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 11
+      },
+      "sha256": "32a0f5df39a338e660267352cfb7d6271ec77f570f2a6dd06714d72d90d62cc4",
+      "sources": [
+        "ld:Apple.list"
+      ]
+    },
+    "Crunchyroll / Domain": {
+      "slug": "crunchyroll",
+      "behavior": "classical",
+      "file": "dist/crunchyroll.list",
+      "count": {
+        "domain": 0,
+        "suffix": 3,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 3
+      },
+      "sha256": "645cfe467214dffcc1d3048d1dd3432b3baa16321f0330bfb97d7cb983896981",
+      "sources": [
+        "ld:Crunchyroll.list"
+      ]
+    },
+    "Popcorn / Domain": {
+      "slug": "popcorn",
+      "behavior": "classical",
+      "file": "dist/popcorn.list",
+      "count": {
+        "domain": 0,
+        "suffix": 1,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 1
+      },
+      "sha256": "65c04d511e295e0acce38ff085cb1272556ded022b4211bef92b3ba710d625db",
+      "sources": [
+        "ld:Popcorn.list"
       ]
     }
   }

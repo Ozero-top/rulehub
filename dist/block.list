@@ -1,6 +1,5 @@
 # RULEHUB: Block / Domain
 # behavior: classical
-# generated: 2026-12-10T07:07:00Z
 # sources: meta:geosite/category-ads-all.yaml, os:Advertising.txt, os:Tracking.txt
 # count: 1651
 

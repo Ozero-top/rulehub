@@ -1,0 +1,6 @@
+# RULEHUB: Popcorn / Domain
+# behavior: classical
+# sources: ld:Popcorn.list
+# count: 1
+
+DOMAIN-SUFFIX,popcorn.plus

@@ -50,3 +50,6 @@ rule-providers:
   "Google / Domain": {type: http, interval: 86400, behavior: classical, format: text, url: "https://raw.githubusercontent.com/Ozero-top/rulehub/main/dist/google.list"}
   "Google / IP": {type: http, interval: 86400, behavior: ipcidr, format: text, url: "https://raw.githubusercontent.com/Ozero-top/rulehub/main/dist/google-ip.list"}
   "BiliBili / Domain": {type: http, interval: 86400, behavior: classical, format: text, url: "https://raw.githubusercontent.com/Ozero-top/rulehub/main/dist/bilibili.list"}
+  "Apple-Custome / Domain": {type: http, interval: 86400, behavior: classical, format: text, url: "https://raw.githubusercontent.com/Ozero-top/rulehub/main/dist/apple-custome.list"}
+  "Crunchyroll / Domain": {type: http, interval: 86400, behavior: classical, format: text, url: "https://raw.githubusercontent.com/Ozero-top/rulehub/main/dist/crunchyroll.list"}
+  "Popcorn / Domain": {type: http, interval: 86400, behavior: classical, format: text, url: "https://raw.githubusercontent.com/Ozero-top/rulehub/main/dist/popcorn.list"}
