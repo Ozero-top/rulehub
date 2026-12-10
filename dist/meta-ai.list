@@ -1,0 +1,14 @@
+# RULEHUB: Meta AI / Domain
+# behavior: classical
+# generated: 2026-12-10T07:06:59Z
+# sources: meta:geosite/meta-ai.yaml
+# count: 8
+
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,vibes.ai

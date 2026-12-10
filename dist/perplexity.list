@@ -1,0 +1,11 @@
+# RULEHUB: Perplexity / Domain
+# behavior: classical
+# generated: 2026-12-10T07:06:59Z
+# sources: meta:geosite/perplexity.yaml
+# count: 5
+
+DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
+DOMAIN,pplx-res.cloudinary.com
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,pplx.ai

@@ -1,0 +1,13 @@
+# RULEHUB: Copilot / Domain
+# behavior: classical
+# generated: 2026-12-10T07:06:59Z
+# sources: meta:geosite/github-copilot.yaml
+# count: 7
+
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,copilot-telemetry-service.githubusercontent.com
+DOMAIN,copilot-telemetry.githubusercontent.com
+DOMAIN,copilot-workspace.githubnext.com
+DOMAIN,copilotprodattachments.blob.core.windows.net
+DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+DOMAIN-SUFFIX,githubcopilot.com

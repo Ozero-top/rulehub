@@ -1,0 +1,11 @@
+# RULEHUB: PlayStation / Domain
+# behavior: classical
+# generated: 2026-12-10T07:06:59Z
+# sources: meta:geosite/playstation.yaml
+# count: 5
+
+DOMAIN-SUFFIX,playstation
+DOMAIN-SUFFIX,playstation.com
+DOMAIN-SUFFIX,playstation.net
+DOMAIN-SUFFIX,playstationnetwork.com
+DOMAIN-SUFFIX,sonyentertainmentnetwork.com

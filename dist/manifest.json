@@ -1,0 +1,871 @@
+{
+  "generated_at": "2026-12-10T07:06:58Z",
+  "base_url": "https://raw.githubusercontent.com/Ozero-top/rulehub/main/dist",
+  "upstreams": {
+    "meta": "8461da715c5570fd691cd5467cc3b19718ff2cae",
+    "os": "19f71fa3f7c81ec32e9ed881e747d7855455a45c",
+    "ld": "681d30136e2d9b79fc93d310638cb7eca1e236e9"
+  },
+  "sets": {
+    "TEST / Domain": {
+      "slug": "test",
+      "behavior": "classical",
+      "file": "dist/test.list",
+      "count": {
+        "domain": 17,
+        "suffix": 602,
+        "keyword": 3,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 622
+      },
+      "sha256": "4efe47aa808388418ec452f1096ddaa4749a6114f9b31d3a36359385af190623",
+      "sources": [
+        "meta:geosite/connectivity-check.yaml",
+        "os:Speedtest.txt"
+      ]
+    },
+    "ChatGPT / Domain": {
+      "slug": "chatgpt",
+      "behavior": "classical",
+      "file": "dist/chatgpt.list",
+      "count": {
+        "domain": 6,
+        "suffix": 33,
+        "keyword": 1,
+        "ipv4": 2,
+        "ipv6": 0,
+        "total": 42
+      },
+      "sha256": "fe062b17c8ab695883479566c3ea3aa82414207a639a53c49475b18bb0022189",
+      "sources": [
+        "meta:geosite/openai.yaml",
+        "os:OpenAI.txt"
+      ]
+    },
+    "Claude / Domain": {
+      "slug": "claude",
+      "behavior": "classical",
+      "file": "dist/claude.list",
+      "count": {
+        "domain": 4,
+        "suffix": 18,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 22
+      },
+      "sha256": "e16eebe342021f6acea8b43abe60684d8fa9eeec3a42d8471a25c1d026932e75",
+      "sources": [
+        "meta:geosite/anthropic.yaml",
+        "os:Claude.txt"
+      ]
+    },
+    "Meta AI / Domain": {
+      "slug": "meta-ai",
+      "behavior": "classical",
+      "file": "dist/meta-ai.list",
+      "count": {
+        "domain": 0,
+        "suffix": 8,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 8
+      },
+      "sha256": "63ecaa069613aefff6275d565f95e4188de80d8b9d424b83d5c525bbe85c4d51",
+      "sources": [
+        "meta:geosite/meta-ai.yaml"
+      ]
+    },
+    "Perplexity / Domain": {
+      "slug": "perplexity",
+      "behavior": "classical",
+      "file": "dist/perplexity.list",
+      "count": {
+        "domain": 2,
+        "suffix": 3,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 5
+      },
+      "sha256": "63395e666f5be21e7601d7e198de12581952f5b4fa1cf26edd11ef72fbda48e0",
+      "sources": [
+        "meta:geosite/perplexity.yaml"
+      ]
+    },
+    "Copilot / Domain": {
+      "slug": "copilot",
+      "behavior": "classical",
+      "file": "dist/copilot.list",
+      "count": {
+        "domain": 6,
+        "suffix": 1,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 7
+      },
+      "sha256": "8473fe9b9b7bc9d0eb8a5674a700e2a8efca2fddd7b263a4817b678239d199f5",
+      "sources": [
+        "meta:geosite/github-copilot.yaml"
+      ]
+    },
+    "Gemini / Domain": {
+      "slug": "gemini",
+      "behavior": "classical",
+      "file": "dist/gemini.list",
+      "count": {
+        "domain": 16,
+        "suffix": 35,
+        "keyword": 3,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 54
+      },
+      "sha256": "5cca3cbbad11e5b9e7e0af2602863471bb5b08f5acafed3de78f98e89397b219",
+      "sources": [
+        "meta:geosite/google-gemini.yaml",
+        "os:Gemini.txt"
+      ]
+    },
+    "GitHub / Domain": {
+      "slug": "github",
+      "behavior": "classical",
+      "file": "dist/github.list",
+      "count": {
+        "domain": 29,
+        "suffix": 31,
+        "keyword": 1,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 61
+      },
+      "sha256": "745617c27752e269f1041e08cd1543b9317fe3ecdd8435869c9c791c3a0c0a77",
+      "sources": [
+        "meta:geosite/github.yaml",
+        "os:GitHub.txt"
+      ]
+    },
+    "Telegram / Domain": {
+      "slug": "telegram",
+      "behavior": "classical",
+      "file": "dist/telegram.list",
+      "count": {
+        "domain": 1,
+        "suffix": 37,
+        "keyword": 2,
+        "ipv4": 9,
+        "ipv6": 4,
+        "total": 53
+      },
+      "sha256": "437046d785512f77a7d2daf55d0b051daee7bcbcc11ec1bfd4a106987bd34009",
+      "sources": [
+        "meta:geosite/telegram.yaml",
+        "os:Telegram.txt"
+      ]
+    },
+    "Telegram / IP": {
+      "slug": "telegram-ip",
+      "behavior": "ipcidr",
+      "file": "dist/telegram-ip.list",
+      "count": {
+        "domain": 0,
+        "suffix": 0,
+        "keyword": 0,
+        "ipv4": 8,
+        "ipv6": 4,
+        "total": 12
+      },
+      "sha256": "796650023a5f79ca2dd9ac495f3649568c6dcafba7a4580bd3cf89c72aed7340",
+      "sources": [
+        "meta:geoip/telegram.yaml"
+      ]
+    },
+    "Twitter / Domain": {
+      "slug": "twitter",
+      "behavior": "classical",
+      "file": "dist/twitter.list",
+      "count": {
+        "domain": 0,
+        "suffix": 28,
+        "keyword": 1,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 29
+      },
+      "sha256": "9e4edd365239f4d735514ca22a71773fc866784023aa4510bf9d082cfa499582",
+      "sources": [
+        "meta:geosite/x.yaml",
+        "os:Twitter.txt"
+      ]
+    },
+    "WhatsApp / Domain": {
+      "slug": "whatsapp",
+      "behavior": "classical",
+      "file": "dist/whatsapp.list",
+      "count": {
+        "domain": 0,
+        "suffix": 11,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 11
+      },
+      "sha256": "577aca986c396c7128ef9b38a911b8de050ede5cee5c7657f02d7139a3885adc",
+      "sources": [
+        "meta:geosite/whatsapp.yaml"
+      ]
+    },
+    "Facebook / Domain": {
+      "slug": "facebook",
+      "behavior": "classical",
+      "file": "dist/facebook.list",
+      "count": {
+        "domain": 1,
+        "suffix": 466,
+        "keyword": 1,
+        "ipv4": 80,
+        "ipv6": 44,
+        "total": 592
+      },
+      "sha256": "633c20f30802a7753a3dbaa14baa38a0ad43b8fcce049bbb2bfb221905f78994",
+      "sources": [
+        "meta:geosite/facebook.yaml",
+        "os:Facebook.txt"
+      ]
+    },
+    "Amazon / Domain": {
+      "slug": "amazon",
+      "behavior": "classical",
+      "file": "dist/amazon.list",
+      "count": {
+        "domain": 0,
+        "suffix": 235,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 235
+      },
+      "sha256": "0db5501550c5207598d7712776bf2e0ec0025f550ac1a92594da65ed5f9ad01a",
+      "sources": [
+        "meta:geosite/amazon.yaml"
+      ]
+    },
+    "Apple-CN / Domain": {
+      "slug": "apple-cn",
+      "behavior": "classical",
+      "file": "dist/apple-cn.list",
+      "count": {
+        "domain": 144,
+        "suffix": 15,
+        "keyword": 0,
+        "ipv4": 4,
+        "ipv6": 0,
+        "total": 163
+      },
+      "sha256": "52b8414a43f2c737722eddf4446a32d4b41f3a47067e4010cc66cfa7cc9ee179",
+      "sources": [
+        "meta:geosite/apple-cn.yaml",
+        "os:AppleCN.txt"
+      ]
+    },
+    "Apple / Domain": {
+      "slug": "apple",
+      "behavior": "classical",
+      "file": "dist/apple.list",
+      "count": {
+        "domain": 11,
+        "suffix": 1418,
+        "keyword": 27,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 1456
+      },
+      "sha256": "5719c78dbac355320aa03cfa7c3354832996a01fe1ebf698a51a8b9ce2f5ebbf",
+      "sources": [
+        "meta:geosite/apple.yaml",
+        "os:Apple.txt"
+      ]
+    },
+    "Microsoft / Domain": {
+      "slug": "microsoft",
+      "behavior": "classical",
+      "file": "dist/microsoft.list",
+      "count": {
+        "domain": 17,
+        "suffix": 622,
+        "keyword": 12,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 651
+      },
+      "sha256": "c1f55d70743cf38b1142d6c410a92365e3bdc4040da003c9aa9ff59d42503c69",
+      "sources": [
+        "meta:geosite/microsoft.yaml",
+        "os:Microsoft.txt",
+        "os:OneDrive.txt"
+      ]
+    },
+    "OKX / Domain": {
+      "slug": "okx",
+      "behavior": "classical",
+      "file": "dist/okx.list",
+      "count": {
+        "domain": 0,
+        "suffix": 404,
+        "keyword": 14,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 418
+      },
+      "sha256": "597083aafea9f7f32b16bca12563b2cf88d5795ab99e035cbbf76485a19c2e14",
+      "sources": [
+        "meta:geosite/okx.yaml",
+        "os:Crypto.txt"
+      ]
+    },
+    "Bybit / Domain": {
+      "slug": "bybit",
+      "behavior": "classical",
+      "file": "dist/bybit.list",
+      "count": {
+        "domain": 2,
+        "suffix": 20,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 22
+      },
+      "sha256": "b538859e3024225a3246d61f3d51dd1daba43fe0ee68a933cab6e1c13c471ed3",
+      "sources": [
+        "meta:geosite/bybit.yaml",
+        "os:Bybit.txt"
+      ]
+    },
+    "Binance / Domain": {
+      "slug": "binance",
+      "behavior": "classical",
+      "file": "dist/binance.list",
+      "count": {
+        "domain": 2,
+        "suffix": 43,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 45
+      },
+      "sha256": "a57c0107c1df3d21b5239a167ecf6c85c2788f1ae54a8f9719cafbe3cebdb73e",
+      "sources": [
+        "meta:geosite/binance.yaml"
+      ]
+    },
+    "TikTok / Domain": {
+      "slug": "tiktok",
+      "behavior": "classical",
+      "file": "dist/tiktok.list",
+      "count": {
+        "domain": 6,
+        "suffix": 33,
+        "keyword": 1,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 40
+      },
+      "sha256": "d2aee118784004ed9cad0e6726451a8af3578c5b0d38d696030ef7ff55c828a3",
+      "sources": [
+        "meta:geosite/tiktok.yaml",
+        "os:TikTok.txt"
+      ]
+    },
+    "Netflix / Domain": {
+      "slug": "netflix",
+      "behavior": "classical",
+      "file": "dist/netflix.list",
+      "count": {
+        "domain": 0,
+        "suffix": 24,
+        "keyword": 1,
+        "ipv4": 36,
+        "ipv6": 86,
+        "total": 147
+      },
+      "sha256": "e3af592a72ac37e2938221ac1651cdede1cc2fdfe1c56dc3b783c1ee665f8a4f",
+      "sources": [
+        "meta:geosite/netflix.yaml",
+        "os:Netflix.txt"
+      ]
+    },
+    "Netflix / IP": {
+      "slug": "netflix-ip",
+      "behavior": "ipcidr",
+      "file": "dist/netflix-ip.list",
+      "count": {
+        "domain": 0,
+        "suffix": 0,
+        "keyword": 0,
+        "ipv4": 36,
+        "ipv6": 86,
+        "total": 122
+      },
+      "sha256": "6e1e71044df2402ff7809341a066c7fa273872f6dcdb38034049f0d926cd8f59",
+      "sources": [
+        "meta:geoip/netflix.yaml"
+      ]
+    },
+    "Disney / Domain": {
+      "slug": "disney",
+      "behavior": "classical",
+      "file": "dist/disney.list",
+      "count": {
+        "domain": 4,
+        "suffix": 218,
+        "keyword": 4,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 226
+      },
+      "sha256": "3a4f724c5f32ca15d597d8d4e1b121c1bc3dcb4137a9ae40453e76137fa2a83e",
+      "sources": [
+        "meta:geosite/disney.yaml",
+        "os:Disney.txt"
+      ]
+    },
+    "HBO / Domain": {
+      "slug": "hbo",
+      "behavior": "classical",
+      "file": "dist/hbo.list",
+      "count": {
+        "domain": 0,
+        "suffix": 65,
+        "keyword": 2,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 67
+      },
+      "sha256": "5e9ed4a96c42fb59e0171608159016fa56d63522f8d90263cf52aa13ce62ae0d",
+      "sources": [
+        "meta:geosite/hbo.yaml",
+        "os:HBO.txt"
+      ]
+    },
+    "Spotify / Domain": {
+      "slug": "spotify",
+      "behavior": "classical",
+      "file": "dist/spotify.list",
+      "count": {
+        "domain": 7,
+        "suffix": 18,
+        "keyword": 1,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 26
+      },
+      "sha256": "f190de273fcca478ced8a4cb7fa1e6d996db8863aef40d94544276f5d10c9e98",
+      "sources": [
+        "meta:geosite/spotify.yaml",
+        "os:Spotify.txt"
+      ]
+    },
+    "Steam / Domain": {
+      "slug": "steam",
+      "behavior": "classical",
+      "file": "dist/steam.list",
+      "count": {
+        "domain": 18,
+        "suffix": 42,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 60
+      },
+      "sha256": "69b8fd65e904e926efba7f0a343fa06eb33cebd8e6646d63f70e309321887a85",
+      "sources": [
+        "meta:geosite/steam.yaml"
+      ]
+    },
+    "Epic / Domain": {
+      "slug": "epic",
+      "behavior": "classical",
+      "file": "dist/epic.list",
+      "count": {
+        "domain": 0,
+        "suffix": 30,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 30
+      },
+      "sha256": "c40b1ca8740dfd6334c2e362aaf268f425fc79b56c660b319f8379cfad513036",
+      "sources": [
+        "meta:geosite/epicgames.yaml"
+      ]
+    },
+    "EA / Domain": {
+      "slug": "ea",
+      "behavior": "classical",
+      "file": "dist/ea.list",
+      "count": {
+        "domain": 4,
+        "suffix": 159,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 163
+      },
+      "sha256": "8b5bbb1686e21967d4e441744dbb7c398a69230f885953be6e52babc8e9c9cac",
+      "sources": [
+        "meta:geosite/ea.yaml"
+      ]
+    },
+    "Blizzard / Domain": {
+      "slug": "blizzard",
+      "behavior": "classical",
+      "file": "dist/blizzard.list",
+      "count": {
+        "domain": 9,
+        "suffix": 16,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 25
+      },
+      "sha256": "27ec8dcf30c0dd41f062cad8712c8bc08f468c7ac64d5acfcfd29a62ad1d669d",
+      "sources": [
+        "meta:geosite/blizzard.yaml"
+      ]
+    },
+    "UBI / Domain": {
+      "slug": "ubi",
+      "behavior": "classical",
+      "file": "dist/ubi.list",
+      "count": {
+        "domain": 27,
+        "suffix": 4,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 31
+      },
+      "sha256": "6c2cc358b7caf15db448333f07bd146a800edb2b7fe92ee8926cd94bffc88e20",
+      "sources": [
+        "meta:geosite/ubisoft.yaml"
+      ]
+    },
+    "PlayStation / Domain": {
+      "slug": "playstation",
+      "behavior": "classical",
+      "file": "dist/playstation.list",
+      "count": {
+        "domain": 0,
+        "suffix": 5,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 5
+      },
+      "sha256": "6541017127bb153f41c9f2212d28ff7bea9d766e5951baa53cf98ee380760f50",
+      "sources": [
+        "meta:geosite/playstation.yaml"
+      ]
+    },
+    "Nintend / Domain": {
+      "slug": "nintendo",
+      "behavior": "classical",
+      "file": "dist/nintendo.list",
+      "count": {
+        "domain": 0,
+        "suffix": 124,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 124
+      },
+      "sha256": "f9c7efcc9a5dc42a6b9f6c29888a5a1c0fb26f34a90588c60e84bee2f5029d60",
+      "sources": [
+        "meta:geosite/nintendo.yaml"
+      ]
+    },
+    "Proxy / Domain": {
+      "slug": "proxy",
+      "behavior": "classical",
+      "file": "dist/proxy.list",
+      "count": {
+        "domain": 0,
+        "suffix": 156,
+        "keyword": 0,
+        "ipv4": 139,
+        "ipv6": 0,
+        "total": 295
+      },
+      "sha256": "216ea8f6615977892080bcacc2907522067f230e6972bbe75d7c7d2eed291ffd",
+      "sources": [
+        "ld:Proxy.list"
+      ]
+    },
+    "Globe / Domain": {
+      "slug": "globe",
+      "behavior": "classical",
+      "file": "dist/globe.list",
+      "count": {
+        "domain": 87,
+        "suffix": 24146,
+        "keyword": 362,
+        "ipv4": 12,
+        "ipv6": 4,
+        "total": 24611
+      },
+      "sha256": "b048cdc37ec873382846609866fa748b5826d9386ad36e24d95fb4fafaabf4d9",
+      "sources": [
+        "meta:geosite/geolocation-!cn.yaml",
+        "os:Proxy.txt"
+      ]
+    },
+    "Block / Domain": {
+      "slug": "block",
+      "behavior": "classical",
+      "file": "dist/block.list",
+      "count": {
+        "domain": 154,
+        "suffix": 1486,
+        "keyword": 7,
+        "ipv4": 4,
+        "ipv6": 0,
+        "total": 1651
+      },
+      "sha256": "20ff2ec806cf9acf32c2cf2a469571f42c0ac22c0574eb1fa51cae89d743f723",
+      "sources": [
+        "meta:geosite/category-ads-all.yaml",
+        "os:Advertising.txt",
+        "os:Tracking.txt"
+      ]
+    },
+    "Nvidia / Domain": {
+      "slug": "nvidia",
+      "behavior": "classical",
+      "file": "dist/nvidia.list",
+      "count": {
+        "domain": 2,
+        "suffix": 63,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 65
+      },
+      "sha256": "1cb30b5df7727ffc088cbc1c373a385f3a4cc7e8330f7016f8c28e9a35518332",
+      "sources": [
+        "meta:geosite/nvidia.yaml"
+      ]
+    },
+    "Reddit / Domain": {
+      "slug": "reddit",
+      "behavior": "classical",
+      "file": "dist/reddit.list",
+      "count": {
+        "domain": 0,
+        "suffix": 12,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 12
+      },
+      "sha256": "455bade0c1275c94691a4b501a6cf8224329171c6001bf308f50540254d204ba",
+      "sources": [
+        "meta:geosite/reddit.yaml"
+      ]
+    },
+    "Groq / Domain": {
+      "slug": "groq",
+      "behavior": "classical",
+      "file": "dist/groq.list",
+      "count": {
+        "domain": 0,
+        "suffix": 1,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 1
+      },
+      "sha256": "0bacb63cd1752d4913702aeec1f1f173248a1bae29e38258721a39a087d493b4",
+      "sources": [
+        "meta:geosite/groq.yaml"
+      ]
+    },
+    "Grok / Domain": {
+      "slug": "grok",
+      "behavior": "classical",
+      "file": "dist/grok.list",
+      "count": {
+        "domain": 0,
+        "suffix": 5,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 5
+      },
+      "sha256": "f0fc1331bdacfc93f9c5f0c507159c0efce777b5679b56206368b7aceed6ba9a",
+      "sources": [
+        "meta:geosite/xai.yaml"
+      ]
+    },
+    "Direct / Domain": {
+      "slug": "direct",
+      "behavior": "classical",
+      "file": "dist/direct.list",
+      "count": {
+        "domain": 0,
+        "suffix": 581,
+        "keyword": 3,
+        "ipv4": 11,
+        "ipv6": 0,
+        "total": 595
+      },
+      "sha256": "a26d8d41a1b80668fdb870ac56c14af0a58655d98a4aeca220817b4314fa1e88",
+      "sources": [
+        "ld:Direct.list",
+        "os:Direct.txt"
+      ]
+    },
+    "Private / Domain": {
+      "slug": "private",
+      "behavior": "classical",
+      "file": "dist/private.list",
+      "count": {
+        "domain": 13,
+        "suffix": 184,
+        "keyword": 6,
+        "ipv4": 16,
+        "ipv6": 12,
+        "total": 231
+      },
+      "sha256": "3ccddd9cc29221e0713d9298ca06dadbd8ee8fef13c3ad0664f37b1c8ddfea73",
+      "sources": [
+        "meta:geosite/private.yaml",
+        "os:Private.txt"
+      ]
+    },
+    "China / Domain": {
+      "slug": "china",
+      "behavior": "classical",
+      "file": "dist/china.list",
+      "count": {
+        "domain": 0,
+        "suffix": 110225,
+        "keyword": 137,
+        "ipv4": 4135,
+        "ipv6": 1269,
+        "total": 115766
+      },
+      "sha256": "36015262ef1f9f87d0fd33996e207d7b7833aa79441480b8f3baac9db03fef78",
+      "sources": [
+        "meta:geosite/cn.yaml",
+        "os:China.txt"
+      ]
+    },
+    "China / IP": {
+      "slug": "china-ip",
+      "behavior": "ipcidr",
+      "file": "dist/china-ip.list",
+      "count": {
+        "domain": 0,
+        "suffix": 0,
+        "keyword": 0,
+        "ipv4": 4133,
+        "ipv6": 1269,
+        "total": 5402
+      },
+      "sha256": "7a500a7f5e20bc06960393d0fb4a0a5d35f2a4a45db3c621c3b41363abe76ea5",
+      "sources": [
+        "meta:geoip/cn.yaml"
+      ]
+    },
+    "Bank-CN / Domain": {
+      "slug": "bank-cn",
+      "behavior": "classical",
+      "file": "dist/bank-cn.list",
+      "count": {
+        "domain": 0,
+        "suffix": 60,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 60
+      },
+      "sha256": "23d72c48954ae66798dff16a6c3cc2e83d0677ef3ac5f4ac610ff2cf2d3731fb",
+      "sources": [
+        "meta:geosite/category-bank-cn.yaml"
+      ]
+    },
+    "Youtube / Domain": {
+      "slug": "youtube",
+      "behavior": "classical",
+      "file": "dist/youtube.list",
+      "count": {
+        "domain": 1,
+        "suffix": 176,
+        "keyword": 2,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 179
+      },
+      "sha256": "0a060fcb9cd2021fabb4ae153a4e12f869f9951eb9b15f8f20b4ad95cf2f5e60",
+      "sources": [
+        "meta:geosite/youtube.yaml",
+        "os:YouTube.txt"
+      ]
+    },
+    "Google / Domain": {
+      "slug": "google",
+      "behavior": "classical",
+      "file": "dist/google.list",
+      "count": {
+        "domain": 19,
+        "suffix": 829,
+        "keyword": 6,
+        "ipv4": 3026,
+        "ipv6": 3762,
+        "total": 7642
+      },
+      "sha256": "a7de9efcb88d0ea699a17d763300518ec19fa5474a7fd480ee2cfe9c820c8adb",
+      "sources": [
+        "meta:geosite/google.yaml",
+        "os:Google.txt"
+      ]
+    },
+    "Google / IP": {
+      "slug": "google-ip",
+      "behavior": "ipcidr",
+      "file": "dist/google-ip.list",
+      "count": {
+        "domain": 0,
+        "suffix": 0,
+        "keyword": 0,
+        "ipv4": 3026,
+        "ipv6": 3762,
+        "total": 6788
+      },
+      "sha256": "5b3aab8e24e15b924c72c3fbe8e7b2e0f40dc3d4f01744e13577d22da659f049",
+      "sources": [
+        "meta:geoip/google.yaml"
+      ]
+    },
+    "BiliBili / Domain": {
+      "slug": "bilibili",
+      "behavior": "classical",
+      "file": "dist/bilibili.list",
+      "count": {
+        "domain": 1,
+        "suffix": 52,
+        "keyword": 0,
+        "ipv4": 0,
+        "ipv6": 0,
+        "total": 53
+      },
+      "sha256": "ddab47b98ca6109866c458a2f2348001015359db228affec1df1a902baa7effa",
+      "sources": [
+        "meta:geosite/bilibili.yaml"
+      ]
+    }
+  }
+}

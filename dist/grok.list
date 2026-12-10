@@ -1,0 +1,11 @@
+# RULEHUB: Grok / Domain
+# behavior: classical
+# generated: 2026-12-10T07:07:00Z
+# sources: meta:geosite/xai.yaml
+# count: 5
+
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grok.x.com
+DOMAIN-SUFFIX,grokbot.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,x.ai
