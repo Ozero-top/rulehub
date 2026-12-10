@@ -22,7 +22,6 @@ import sys
 import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
 from pathlib import Path
 
 import yaml
@@ -186,7 +185,6 @@ def render_list(name, behavior, data, sources_text):
     lines = [
         f"# RULEHUB: {name}",
         f"# behavior: {behavior}",
-        f"# generated: {datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}",
         f"# sources: {sources_text}",
         f"# count: {sum(len(v) for v in data.values())}",
         "",
@@ -258,7 +256,6 @@ def main():
             texts[(set_name, up, path)] = text
 
     manifest = {
-        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "base_url": args.base_url.rstrip("/"),
         "upstreams": upstream_commits(upstreams),
         "sets": {},

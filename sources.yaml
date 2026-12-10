@@ -1,6 +1,6 @@
 # =====================================================================
 # rulehub 上游与规则集映射
-# 专门为 gateway-dual-v2.yaml 的 rule-providers 服务
+# 专门为 gateway-dual-v2.yaml / single-sub-v2.yaml / dual-merged-v2.yaml 服务
 #
 # upstream:
 #   meta = MetaCubeX/meta-rules-dat  meta 分支（geo/geosite/*.yaml、geo/geoip/*.yaml）
@@ -300,3 +300,19 @@ sets:
     slug: bilibili
     sources:
       - {up: meta, path: geosite/bilibili.yaml}
+
+  # 以下 3 组仅 single-sub-v2 / dual-merged-v2 使用
+  "Apple-Custome / Domain":
+    slug: apple-custome
+    sources:
+      - {up: ld, path: Apple.list}
+
+  "Crunchyroll / Domain":
+    slug: crunchyroll
+    sources:
+      - {up: ld, path: Crunchyroll.list}
+
+  "Popcorn / Domain":
+    slug: popcorn
+    sources:
+      - {up: ld, path: Popcorn.list}
