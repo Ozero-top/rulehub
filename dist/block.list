@@ -1,7 +1,7 @@
 # RULEHUB: Block / Domain
 # behavior: classical
 # sources: meta:geosite/category-ads-all.yaml, os:Advertising.txt, os:Tracking.txt
-# count: 1651
+# count: 1657
 
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
@@ -213,6 +213,8 @@ DOMAIN-SUFFIX,actionads.ru
 DOMAIN-SUFFIX,actionpay.ru
 DOMAIN-SUFFIX,ad-balancer.at
 DOMAIN-SUFFIX,ad-brix.com
+DOMAIN-SUFFIX,ad-cdn.qingting.fm
+DOMAIN-SUFFIX,ad-cdn.qtfm.cn
 DOMAIN-SUFFIX,ad-center.com
 DOMAIN-SUFFIX,ad-cloud.jp
 DOMAIN-SUFFIX,ad-delivery.net
@@ -242,7 +244,9 @@ DOMAIN-SUFFIX,ad.m.iqiyi.com
 DOMAIN-SUFFIX,ad.mail.ru
 DOMAIN-SUFFIX,ad.mi.com
 DOMAIN-SUFFIX,ad.mobile.youku.com
+DOMAIN-SUFFIX,ad.qingting.fm
 DOMAIN-SUFFIX,ad.qq.com
+DOMAIN-SUFFIX,ad.qtfm.cn
 DOMAIN-SUFFIX,ad.qun.qq.com
 DOMAIN-SUFFIX,ad.sina.com.cn
 DOMAIN-SUFFIX,ad.sohu.com
@@ -342,6 +346,8 @@ DOMAIN-SUFFIX,adjust.net.in
 DOMAIN-SUFFIX,adjust.world
 DOMAIN-SUFFIX,adkernel.com
 DOMAIN-SUFFIX,adkwai.com
+DOMAIN-SUFFIX,adlaunch.qingting.fm
+DOMAIN-SUFFIX,adlaunch.qtfm.cn
 DOMAIN-SUFFIX,adlooxtracking.com
 DOMAIN-SUFFIX,admarvel.com
 DOMAIN-SUFFIX,admaster.com.cn

@@ -1,7 +1,7 @@
 {
   "base_url": "https://cdn.jsdelivr.net/gh/Ozero-top/rulehub@main/dist",
   "upstreams": {
-    "meta": "8461da715c5570fd691cd5467cc3b19718ff2cae",
+    "meta": "8600f4938937951c63ab77764e067cc0254ba858",
     "os": "fb1cbf48e91256e49e969d7b0390f3f405f10bc7",
     "ld": "681d30136e2d9b79fc93d310638cb7eca1e236e9"
   },
@@ -608,14 +608,14 @@
       "behavior": "classical",
       "file": "dist/globe.list",
       "count": {
-        "domain": 87,
-        "suffix": 24146,
+        "domain": 85,
+        "suffix": 24149,
         "keyword": 362,
         "ipv4": 12,
         "ipv6": 4,
-        "total": 24611
+        "total": 24612
       },
-      "sha256": "2f99ca1ce0561562b060b31dfa55b42500e45c7ff9c8ec9c63152607c42c3757",
+      "sha256": "06f820545264e573704ceab1366e03449db0aafb253e1888bff280d6ec110c32",
       "sources": [
         "meta:geosite/geolocation-!cn.yaml",
         "os:Proxy.txt"
@@ -627,13 +627,13 @@
       "file": "dist/block.list",
       "count": {
         "domain": 154,
-        "suffix": 1486,
+        "suffix": 1492,
         "keyword": 7,
         "ipv4": 4,
         "ipv6": 0,
-        "total": 1651
+        "total": 1657
       },
-      "sha256": "3247b0137b530796bbb9cc15c6925e88e59caaf188666faf15b674b746038d2a",
+      "sha256": "12a54035781bbd5511eee48ac4ff71f72217bb38a23d4f0bf79eeaf819ee131b",
       "sources": [
         "meta:geosite/category-ads-all.yaml",
         "os:Advertising.txt",
@@ -770,11 +770,11 @@
         "domain": 0,
         "suffix": 0,
         "keyword": 0,
-        "ipv4": 4133,
-        "ipv6": 1269,
-        "total": 5402
+        "ipv4": 4137,
+        "ipv6": 1287,
+        "total": 5424
       },
-      "sha256": "b1bf07fd973bd49d593bd8eab92fd730dbbc2cb236c0747cb77054590a13b826",
+      "sha256": "2c681642533d94d34168fa9460b3c70b1fa346fd7788973813cffd08d43e0eac",
       "sources": [
         "meta:geoip/cn.yaml"
       ]
@@ -840,11 +840,11 @@
         "domain": 0,
         "suffix": 0,
         "keyword": 0,
-        "ipv4": 3026,
-        "ipv6": 3762,
-        "total": 6788
+        "ipv4": 3048,
+        "ipv6": 3633,
+        "total": 6681
       },
-      "sha256": "5ea2d80c9780676edca50f019718ddfce2be05945ffca775701f97804bbfff99",
+      "sha256": "80735bc507ef834e73ec45ea02a5cc3e58a986896f0c0ad923b2d2baac1744de",
       "sources": [
         "meta:geoip/google.yaml"
       ]
