@@ -1,8 +1,8 @@
 {
   "base_url": "https://cdn.jsdelivr.net/gh/Ozero-top/rulehub@main/dist",
   "upstreams": {
-    "meta": "8600f4938937951c63ab77764e067cc0254ba858",
-    "os": "fb1cbf48e91256e49e969d7b0390f3f405f10bc7",
+    "meta": "87817e7477e76c6f6ce55a6ea29c44ac0279fc1c",
+    "os": "11b8b8c9bc6353393cecdd9d3acf4fd9184edfd0",
     "ld": "681d30136e2d9b79fc93d310638cb7eca1e236e9"
   },
   "sets": {
@@ -116,14 +116,14 @@
       "behavior": "classical",
       "file": "dist/gemini.list",
       "count": {
-        "domain": 16,
-        "suffix": 35,
+        "domain": 22,
+        "suffix": 36,
         "keyword": 3,
         "ipv4": 0,
         "ipv6": 0,
-        "total": 54
+        "total": 61
       },
-      "sha256": "072f1dce1330977ef306798743571ca8f10372c81121e70064a5906519e25d8e",
+      "sha256": "17974afa5e7c0fda1c89df2580885127557550c2c92e4f8c8debf383bdabb6a7",
       "sources": [
         "meta:geosite/google-gemini.yaml",
         "os:Gemini.txt"
@@ -770,11 +770,11 @@
         "domain": 0,
         "suffix": 0,
         "keyword": 0,
-        "ipv4": 4137,
-        "ipv6": 1287,
-        "total": 5424
+        "ipv4": 4139,
+        "ipv6": 1292,
+        "total": 5431
       },
-      "sha256": "2c681642533d94d34168fa9460b3c70b1fa346fd7788973813cffd08d43e0eac",
+      "sha256": "b0301d702ad5bb653b00ccd608ea6de5a0bc6dbef4711cb7555144df35c2aec9",
       "sources": [
         "meta:geoip/cn.yaml"
       ]
