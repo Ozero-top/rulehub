@@ -1,7 +1,7 @@
 # RULEHUB: Globe / Domain
 # behavior: classical
 # sources: meta:geosite/geolocation-!cn.yaml, os:Proxy.txt
-# count: 24612
+# count: 24613
 
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -17655,6 +17655,7 @@ DOMAIN-SUFFIX,quran.com
 DOMAIN-SUFFIX,qutebrowser.org
 DOMAIN-SUFFIX,qwant.com
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qysg.cc
 DOMAIN-SUFFIX,qysg7.buzz
