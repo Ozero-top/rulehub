@@ -1,7 +1,7 @@
 # RULEHUB: Block / Domain
 # behavior: classical
 # sources: meta:geosite/category-ads-all.yaml, os:Advertising.txt, os:Tracking.txt
-# count: 1657
+# count: 1656
 
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
@@ -177,7 +177,6 @@ DOMAIN-SUFFIX,3721zh.com
 DOMAIN-SUFFIX,3cinteractive.com
 DOMAIN-SUFFIX,4336wang.cn
 DOMAIN-SUFFIX,4mads.com
-DOMAIN-SUFFIX,51.la
 DOMAIN-SUFFIX,51chumoping.com
 DOMAIN-SUFFIX,51mld.cn
 DOMAIN-SUFFIX,51mypc.cn
@@ -675,7 +674,6 @@ DOMAIN-SUFFIX,da.hunantv.com
 DOMAIN-SUFFIX,da.mgtv.com
 DOMAIN-SUFFIX,dafapromo.com
 DOMAIN-SUFFIX,daitdai.com
-DOMAIN-SUFFIX,data.flurry.com
 DOMAIN-SUFFIX,data.mistat.india.xiaomi.com
 DOMAIN-SUFFIX,data.mistat.intl.xiaomi.com
 DOMAIN-SUFFIX,data.mistat.rus.xiaomi.com
@@ -697,6 +695,7 @@ DOMAIN-SUFFIX,dotomi.com
 DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,doubleverify.com
 DOMAIN-SUFFIX,drmcmm.baidu.com

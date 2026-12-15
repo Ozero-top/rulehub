@@ -1,7 +1,7 @@
 # RULEHUB: Gemini / Domain
 # behavior: classical
 # sources: meta:geosite/google-gemini.yaml, os:Gemini.txt
-# count: 61
+# count: 62
 
 DOMAIN,ai.google.dev
 DOMAIN,aicode.clients.google.com
@@ -39,6 +39,7 @@ DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,flow.google
 DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
