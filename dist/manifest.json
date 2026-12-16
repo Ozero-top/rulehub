@@ -1,8 +1,8 @@
 {
   "base_url": "https://cdn.jsdelivr.net/gh/Ozero-top/rulehub@main/dist",
   "upstreams": {
-    "meta": "dbcd3b2df1bb1f71757472d013a1a701c40de16d",
-    "os": "e9e7dc3dd98ae63fa7d8b40a6db4998bfbef6222",
+    "meta": "c9fce82a780ab84a8e7605a8749dbc2e96e597f1",
+    "os": "92726212b8ed8df2cfdbebedc457b22a99eb8dc8",
     "ld": "681d30136e2d9b79fc93d310638cb7eca1e236e9"
   },
   "sets": {
@@ -30,13 +30,13 @@
       "file": "dist/chatgpt.list",
       "count": {
         "domain": 6,
-        "suffix": 33,
+        "suffix": 34,
         "keyword": 1,
         "ipv4": 2,
         "ipv6": 0,
-        "total": 42
+        "total": 43
       },
-      "sha256": "30b800db787ce8e1b8c3d17835acbf41b7d362bdb915f18c74774aa648a32ed9",
+      "sha256": "7c5446a6b86ba43133be4d44587c94930a4f738ea50f14dc226c54f2ac7b57a0",
       "sources": [
         "meta:geosite/openai.yaml",
         "os:OpenAI.txt"
@@ -609,13 +609,13 @@
       "file": "dist/globe.list",
       "count": {
         "domain": 87,
-        "suffix": 24151,
+        "suffix": 24158,
         "keyword": 363,
         "ipv4": 12,
         "ipv6": 4,
-        "total": 24617
+        "total": 24624
       },
-      "sha256": "6500eb8e89e5b0ece222ef7b0bd28681b472ef701c25fcc6f181c6cc3b37d654",
+      "sha256": "7220444bf0e606d08bb25ea5e04673f8c1b796783f3310c248a387bf99900133",
       "sources": [
         "meta:geosite/geolocation-!cn.yaml",
         "os:Proxy.txt"

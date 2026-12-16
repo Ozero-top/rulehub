@@ -1,7 +1,7 @@
 # RULEHUB: ChatGPT / Domain
 # behavior: classical
 # sources: meta:geosite/openai.yaml, os:OpenAI.txt
-# count: 42
+# count: 43
 
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,openai.qualtrics.com
@@ -35,6 +35,7 @@ DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,segment.io
