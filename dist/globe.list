@@ -1,7 +1,7 @@
 # RULEHUB: Globe / Domain
 # behavior: classical
 # sources: meta:geosite/geolocation-!cn.yaml, os:Proxy.txt
-# count: 24624
+# count: 24626
 
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -16019,6 +16019,7 @@ DOMAIN-SUFFIX,op7979.com
 DOMAIN-SUFFIX,open.firstory.me
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openamt.com
 DOMAIN-SUFFIX,openapi-quote.longbridge.cn
@@ -20023,6 +20024,7 @@ DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,t2.ru
 DOMAIN-SUFFIX,t66y.com
 DOMAIN-SUFFIX,taa-usa.org
+DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,taboola.com
 DOMAIN-SUFFIX,tabooporn.tv
 DOMAIN-SUFFIX,tabooporns.com
