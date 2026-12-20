@@ -1,8 +1,8 @@
 {
   "base_url": "https://cdn.jsdelivr.net/gh/Ozero-top/rulehub@main/dist",
   "upstreams": {
-    "meta": "65cb85b26572d5d803a17fb86fae9a17c3fa2c92",
-    "os": "c3e66ea8fb7bdc6eb8d82bf39bd34c7ba9e24202",
+    "meta": "13d3b149e3000c7cc9c63101414ffaf77469b8f9",
+    "os": "7a9875451b8513dace2f123e4db8f47d91b70f4b",
     "ld": "681d30136e2d9b79fc93d310638cb7eca1e236e9"
   },
   "sets": {
@@ -226,10 +226,10 @@
         "suffix": 466,
         "keyword": 1,
         "ipv4": 80,
-        "ipv6": 43,
-        "total": 591
+        "ipv6": 45,
+        "total": 593
       },
-      "sha256": "5462c0209daf8e08fd015e4a007efe2b1f12b720c4dd657281ff54e112f77bef",
+      "sha256": "2bdfe319abf195b7cb73d2102cd7eb8517dbec046d6542a96dc70ae639a2d751",
       "sources": [
         "meta:geosite/facebook.yaml",
         "os:Facebook.txt"
@@ -609,13 +609,13 @@
       "file": "dist/globe.list",
       "count": {
         "domain": 89,
-        "suffix": 24207,
-        "keyword": 363,
+        "suffix": 24646,
+        "keyword": 392,
         "ipv4": 12,
         "ipv6": 4,
-        "total": 24675
+        "total": 25143
       },
-      "sha256": "065f53027554b9833d6e997c10156752cceaee381d4592a7b9bb34d37dd00cdf",
+      "sha256": "12c67cb49310b9dae2f8621df0b3dc6be6b469086eb8fb40be2864ea9223b784",
       "sources": [
         "meta:geosite/geolocation-!cn.yaml",
         "os:Proxy.txt"
@@ -752,11 +752,11 @@
         "domain": 0,
         "suffix": 110225,
         "keyword": 137,
-        "ipv4": 4141,
-        "ipv6": 1292,
-        "total": 115795
+        "ipv4": 4136,
+        "ipv6": 1293,
+        "total": 115791
       },
-      "sha256": "8e1aec87bd8b04653ceb61a90d43ed2094c76d6d07532fbd8af479e9870d2cb7",
+      "sha256": "a7a012f108cbea1a4c1918d77acdcc5d7aec10e91ec87ec5e70a9cc3c9075367",
       "sources": [
         "meta:geosite/cn.yaml",
         "os:China.txt"
@@ -821,12 +821,12 @@
       "count": {
         "domain": 19,
         "suffix": 832,
-        "keyword": 6,
-        "ipv4": 3048,
-        "ipv6": 3633,
-        "total": 7538
+        "keyword": 7,
+        "ipv4": 3035,
+        "ipv6": 3628,
+        "total": 7521
       },
-      "sha256": "697fb715c5b460e58948efb537c53301e72e8c871a5aa7d9bce8421e78371d15",
+      "sha256": "321754b6c7f133243959c15c577a53d5c4951bb1ca6bc9b5d6cae1160e3fe9e3",
       "sources": [
         "meta:geosite/google.yaml",
         "os:Google.txt"
