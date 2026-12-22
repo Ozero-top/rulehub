@@ -1,7 +1,7 @@
 # RULEHUB: Globe / Domain
 # behavior: classical
 # sources: meta:geosite/geolocation-!cn.yaml, os:Proxy.txt
-# count: 25172
+# count: 25173
 
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -22504,6 +22504,7 @@ DOMAIN-SUFFIX,vodafone.com.tr
 DOMAIN-SUFFIX,voicettank.org
 DOMAIN-SUFFIX,vokevr.com
 DOMAIN-SUFFIX,vol.moe
+DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,volvo
 DOMAIN-SUFFIX,volvo.ca
 DOMAIN-SUFFIX,volvo.com

@@ -1,8 +1,8 @@
 {
   "base_url": "https://cdn.jsdelivr.net/gh/Ozero-top/rulehub@main/dist",
   "upstreams": {
-    "meta": "35c897fd08a7e79cdc5b75a8a7a8057baa52284f",
-    "os": "7a9875451b8513dace2f123e4db8f47d91b70f4b",
+    "meta": "72a5474a02fc0877e3471fb9fe37c6c9ddc012cd",
+    "os": "5ae861087d31d885f957622d9b85ba50b7693988",
     "ld": "681d30136e2d9b79fc93d310638cb7eca1e236e9"
   },
   "sets": {
@@ -609,13 +609,13 @@
       "file": "dist/globe.list",
       "count": {
         "domain": 89,
-        "suffix": 24675,
+        "suffix": 24676,
         "keyword": 392,
         "ipv4": 12,
         "ipv6": 4,
-        "total": 25172
+        "total": 25173
       },
-      "sha256": "d58ba0cdcc88192baab38bd9ff2c1526456f3adbb686a684078e2107b8162285",
+      "sha256": "5e176bf18b6c5f95d1466919ed873f09bde0f8a312ca6feeff27c1d07e7417cb",
       "sources": [
         "meta:geosite/geolocation-!cn.yaml",
         "os:Proxy.txt"
