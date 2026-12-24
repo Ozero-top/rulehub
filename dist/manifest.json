@@ -1,8 +1,8 @@
 {
   "base_url": "https://cdn.jsdelivr.net/gh/Ozero-top/rulehub@main/dist",
   "upstreams": {
-    "meta": "661ebff55677c4bb771bd7fa71ebd225c1e7e711",
-    "os": "5ae861087d31d885f957622d9b85ba50b7693988",
+    "meta": "7ba6e2385fa809f4405b7ac8d3dbd5948d799f79",
+    "os": "58427b203d94c38a7e2e61c9cd8a89b1a31e9644",
     "ld": "681d30136e2d9b79fc93d310638cb7eca1e236e9"
   },
   "sets": {
@@ -770,11 +770,11 @@
         "domain": 0,
         "suffix": 0,
         "keyword": 0,
-        "ipv4": 4134,
+        "ipv4": 4111,
         "ipv6": 1293,
-        "total": 5427
+        "total": 5404
       },
-      "sha256": "c066e2a2ebe963665a0d6802dbedb4b90bce9a3e5814298066abc88799b09622",
+      "sha256": "254a51d9a99f8d5060426eeba867fc2e6abc74e4806cbb640df8791ae284af46",
       "sources": [
         "meta:geoip/cn.yaml"
       ]
@@ -840,11 +840,11 @@
         "domain": 0,
         "suffix": 0,
         "keyword": 0,
-        "ipv4": 3035,
-        "ipv6": 3628,
-        "total": 6663
+        "ipv4": 3048,
+        "ipv6": 3650,
+        "total": 6698
       },
-      "sha256": "260c1de0968e9ef1669ffe4b0f9f75fd9744f3304ec138fd4d2ff408ae7b6f66",
+      "sha256": "4f4c67374f3adfde83d62cb1d75a785de00e220d34175086b51434986c8787cb",
       "sources": [
         "meta:geoip/google.yaml"
       ]
