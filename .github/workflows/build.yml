@@ -28,8 +28,15 @@ jobs:
       - name: Install deps
         run: pip install pyyaml
 
+      - name: Record base commit
+        run: echo "OLD_SHA=$(git rev-parse --short HEAD)" >> "$GITHUB_ENV"
+
       - name: Build rule sets
         run: python scripts/build.py --base-url "https://cdn.jsdelivr.net/gh/${{ github.repository }}@main/dist"
+
+      - name: Generate update report
+        id: report
+        run: python scripts/report.py --out "$RUNNER_TEMP/release-notes.md" --asset "$RUNNER_TEMP/rulehub-diff.md"
 
       - name: Commit changes
         run: |
@@ -42,3 +49,36 @@ jobs:
             git commit -m "chore: rebuild $(date -u +%Y-%m-%d)"
             git push
           fi
+          echo "NEW_SHA=$(git rev-parse --short HEAD)" >> "$GITHUB_ENV"
+
+      - name: Prepare release meta
+        if: steps.report.outputs.changed == 'true'
+        id: meta
+        run: |
+          TAG="rules-$(TZ='Asia/Shanghai' date +'%Y%m%d-%H%M%S')"
+          TITLE="规则更新 $(TZ='Asia/Shanghai' date +'%Y-%m-%d %H:%M')（北京时间）"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "title=$TITLE" >> "$GITHUB_OUTPUT"
+
+      - name: Publish update report
+        if: steps.report.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.meta.outputs.tag }}
+          TITLE: ${{ steps.meta.outputs.title }}
+        run: |
+          NOTES="$RUNNER_TEMP/release-notes.md"
+          if [ -n "$NEW_SHA" ] && [ "$NEW_SHA" != "$OLD_SHA" ]; then
+            {
+              echo ""
+              echo "---"
+              echo ""
+              echo "变更提交：[\`${NEW_SHA}\`](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/commit/${NEW_SHA})（对比 \`${OLD_SHA}\` → \`${NEW_SHA}\`）"
+            } >> "$NOTES"
+          fi
+          ASSET="$RUNNER_TEMP/rulehub-diff-${TAG}.md"
+          cp "$RUNNER_TEMP/rulehub-diff.md" "$ASSET"
+          gh release create "$TAG" "$ASSET" \
+            --title "$TITLE" \
+            --notes-file "$NOTES" \
+            --latest

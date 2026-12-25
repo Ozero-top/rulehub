@@ -82,7 +82,10 @@ https://raw.githubusercontent.com/Ozero-top/rulehub/main/dist/
 1. 仓库需为 public，加速源与 raw 才能被路由器访问。
 2. Settings → Actions → General → Workflow permissions 选择 **Read and write**。
 3. 每天 03:00 UTC 自动构建；上游无变化则不产生空提交。
-4. 也可在 Actions 页手动运行 `build-rules`。
+4. 每次构建若规则有新增或删除，会自动在 [Releases](https://github.com/Ozero-top/rulehub/releases) 发布一份**规则更新报告**：按规则集列出变动条数、新增与删除的规则明细（内容过长时正文展示摘要，完整差异见 Release 附件 `rulehub-diff-*.md`），并记录上游 commit 变化；无实际规则变化时不发布。
+5. 也可在 Actions 页手动运行 `build-rules`。
+
+> 报告由 `scripts/report.py` 对比「上次已提交的 `dist/`（`HEAD`）」与「本次构建结果」生成，因此报告内容与当次提交的 `dist` 改动一致。
 
 ## 本地构建
 
