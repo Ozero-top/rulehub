@@ -1,7 +1,7 @@
 # RULEHUB: Microsoft / Domain
 # behavior: classical
 # sources: meta:geosite/microsoft.yaml, os:Microsoft.txt, os:OneDrive.txt
-# count: 651
+# count: 653
 
 DOMAIN,aurora-customization-usw2.lithium.com
 DOMAIN,github-api.arkoselabs.com
@@ -493,9 +493,12 @@ DOMAIN-SUFFIX,office365love.com
 DOMAIN-SUFFIX,office365tw.com
 DOMAIN-SUFFIX,officeplus.cn
 DOMAIN-SUFFIX,officewebapps.cn
-DOMAIN-SUFFIX,onedrive
+DOMAIN-SUFFIX,onedrive.co
+DOMAIN-SUFFIX,onedrive.co.uk
 DOMAIN-SUFFIX,onedrive.com
-DOMAIN-SUFFIX,onedriveupdater
+DOMAIN-SUFFIX,onedrive.eu
+DOMAIN-SUFFIX,onedrive.net
+DOMAIN-SUFFIX,onedrive.org
 DOMAIN-SUFFIX,onenote.com
 DOMAIN-SUFFIX,onenote.net
 DOMAIN-SUFFIX,onestore.ms
@@ -555,7 +558,6 @@ DOMAIN-SUFFIX,sovcloud-static.cn
 DOMAIN-SUFFIX,sovcloud-usercontent.cn
 DOMAIN-SUFFIX,sovcloud.cn
 DOMAIN-SUFFIX,spo-msedge.net
-DOMAIN-SUFFIX,spoprod-a.akamaihd.net
 DOMAIN-SUFFIX,sprinklesapp.com
 DOMAIN-SUFFIX,sqlserveronlinux.com
 DOMAIN-SUFFIX,staffhub.ms

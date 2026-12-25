@@ -1,7 +1,7 @@
 {
   "base_url": "https://cdn.jsdelivr.net/gh/Ozero-top/rulehub@main/dist",
   "upstreams": {
-    "meta": "7ba6e2385fa809f4405b7ac8d3dbd5948d799f79",
+    "meta": "d03eb1d1a9bf8daa5017c98c02595cf00b24d31c",
     "os": "58427b203d94c38a7e2e61c9cd8a89b1a31e9644",
     "ld": "681d30136e2d9b79fc93d310638cb7eca1e236e9"
   },
@@ -116,14 +116,14 @@
       "behavior": "classical",
       "file": "dist/gemini.list",
       "count": {
-        "domain": 22,
-        "suffix": 37,
+        "domain": 30,
+        "suffix": 32,
         "keyword": 3,
         "ipv4": 0,
         "ipv6": 0,
-        "total": 62
+        "total": 65
       },
-      "sha256": "aed5cc240f7a10f360b2c699ba2741fdfb173c5658f64f7474ab37b34f3a9b1e",
+      "sha256": "20c2739ea26f5878450d19610ed7dbfc4e57d268eee1d3562e534e4051bd14fc",
       "sources": [
         "meta:geosite/google-gemini.yaml",
         "os:Gemini.txt"
@@ -294,13 +294,13 @@
       "file": "dist/microsoft.list",
       "count": {
         "domain": 17,
-        "suffix": 622,
+        "suffix": 624,
         "keyword": 12,
         "ipv4": 0,
         "ipv6": 0,
-        "total": 651
+        "total": 653
       },
-      "sha256": "780bdb4a7b663451797c05748ee4e746790271cf90ca8518c757abb20b3d080c",
+      "sha256": "ead87fc8eebc3058ba83e07c53ce64f1341d99eb677c146a747038810bc5b2be",
       "sources": [
         "meta:geosite/microsoft.yaml",
         "os:Microsoft.txt",
@@ -349,13 +349,13 @@
       "file": "dist/binance.list",
       "count": {
         "domain": 2,
-        "suffix": 43,
+        "suffix": 44,
         "keyword": 0,
         "ipv4": 0,
         "ipv6": 0,
-        "total": 45
+        "total": 46
       },
-      "sha256": "c88f7bbdff522d1d9f53d2a717616eac52ced8c1f09e9d28a57d860b562aa397",
+      "sha256": "b7d7b9ed2dc7cb65edf14e97c2637ff83c0ecbbb025df9e52ce2d919313529d6",
       "sources": [
         "meta:geosite/binance.yaml"
       ]
@@ -609,13 +609,13 @@
       "file": "dist/globe.list",
       "count": {
         "domain": 89,
-        "suffix": 24676,
+        "suffix": 24667,
         "keyword": 392,
         "ipv4": 12,
         "ipv6": 4,
-        "total": 25173
+        "total": 25164
       },
-      "sha256": "5e176bf18b6c5f95d1466919ed873f09bde0f8a312ca6feeff27c1d07e7417cb",
+      "sha256": "45abeffd36043a02c7a4410b7be03bfab999039f01e5ebc9cd4957703914eb1f",
       "sources": [
         "meta:geosite/geolocation-!cn.yaml",
         "os:Proxy.txt"
@@ -663,13 +663,13 @@
       "file": "dist/reddit.list",
       "count": {
         "domain": 0,
-        "suffix": 12,
+        "suffix": 13,
         "keyword": 0,
         "ipv4": 0,
         "ipv6": 0,
-        "total": 12
+        "total": 13
       },
-      "sha256": "63422d7e7188a979690196e5e89c5ea233c6fad14dd086e32d0f96e77e7e3204",
+      "sha256": "e5c9abaf590b52968b5999e46340470a4a4f2c67d19dd96a4f3a998b06274ca2",
       "sources": [
         "meta:geosite/reddit.yaml"
       ]
@@ -749,14 +749,14 @@
       "behavior": "classical",
       "file": "dist/china.list",
       "count": {
-        "domain": 0,
-        "suffix": 110225,
+        "domain": 6,
+        "suffix": 112639,
         "keyword": 137,
         "ipv4": 4136,
         "ipv6": 1293,
-        "total": 115791
+        "total": 118211
       },
-      "sha256": "a7a012f108cbea1a4c1918d77acdcc5d7aec10e91ec87ec5e70a9cc3c9075367",
+      "sha256": "399287fc48aeb9ee24feb5ccbd6491fddcca905f936b3f022a1ebbbda020433a",
       "sources": [
         "meta:geosite/cn.yaml",
         "os:China.txt"
@@ -785,13 +785,13 @@
       "file": "dist/bank-cn.list",
       "count": {
         "domain": 0,
-        "suffix": 60,
+        "suffix": 140,
         "keyword": 0,
         "ipv4": 0,
         "ipv6": 0,
-        "total": 60
+        "total": 140
       },
-      "sha256": "8fb5186565ce426f31c57610793ac6f1463cc97b23e4194df1d22bbc83556a76",
+      "sha256": "4b05573b7e5c64ba5ed8091c2be6f1d07a8f249092393c2db58933370ce0ee7c",
       "sources": [
         "meta:geosite/category-bank-cn.yaml"
       ]
@@ -820,13 +820,13 @@
       "file": "dist/google.list",
       "count": {
         "domain": 19,
-        "suffix": 832,
+        "suffix": 833,
         "keyword": 7,
         "ipv4": 3035,
         "ipv6": 3628,
-        "total": 7521
+        "total": 7522
       },
-      "sha256": "321754b6c7f133243959c15c577a53d5c4951bb1ca6bc9b5d6cae1160e3fe9e3",
+      "sha256": "f3666fcbe7432d7c0fae4043d41facd17bdbcc0483e71ee8ebd00a85d78828e3",
       "sources": [
         "meta:geosite/google.yaml",
         "os:Google.txt"

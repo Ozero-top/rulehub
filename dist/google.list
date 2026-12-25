@@ -1,7 +1,7 @@
 # RULEHUB: Google / Domain
 # behavior: classical
 # sources: meta:geosite/google.yaml, os:Google.txt
-# count: 7521
+# count: 7522
 
 DOMAIN,apps5.oingo.com
 DOMAIN,avail.googleflights.net
@@ -42,6 +42,7 @@ DOMAIN-SUFFIX,advertiserscommunity.com
 DOMAIN-SUFFIX,adwords-community.com
 DOMAIN-SUFFIX,adwords.com
 DOMAIN-SUFFIX,adwordsexpress.com
+DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,android
 DOMAIN-SUFFIX,android.com

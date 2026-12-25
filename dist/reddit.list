@@ -1,7 +1,7 @@
 # RULEHUB: Reddit / Domain
 # behavior: classical
 # sources: meta:geosite/reddit.yaml
-# count: 12
+# count: 13
 
 DOMAIN-SUFFIX,redd.it
 DOMAIN-SUFFIX,reddit.app.link
@@ -15,3 +15,4 @@ DOMAIN-SUFFIX,redditmedia.com
 DOMAIN-SUFFIX,redditspace.com
 DOMAIN-SUFFIX,redditstatic.com
 DOMAIN-SUFFIX,redditstatus.com
+DOMAIN-SUFFIX,reddituploads.com
