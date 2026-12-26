@@ -1,7 +1,7 @@
 # RULEHUB: Facebook / Domain
 # behavior: classical
 # sources: meta:geosite/facebook.yaml, os:Facebook.txt
-# count: 593
+# count: 594
 
 DOMAIN,fbcdn-a.akamaihd.net
 DOMAIN-SUFFIX,aboutfacebook.com
@@ -433,6 +433,7 @@ DOMAIN-SUFFIX,liverail.tv
 DOMAIN-SUFFIX,lnstagram-help.com
 DOMAIN-SUFFIX,login-account.net
 DOMAIN-SUFFIX,markzuckerberg.com
+DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,midentsolutions.com
 DOMAIN-SUFFIX,mobilefacebook.com
 DOMAIN-SUFFIX,moneywithfacebook.com

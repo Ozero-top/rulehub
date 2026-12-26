@@ -1,7 +1,7 @@
 # RULEHUB: Direct / Domain
 # behavior: classical
 # sources: ld:Direct.list, os:Direct.txt
-# count: 595
+# count: 593
 
 DOMAIN-SUFFIX,0033cas.com
 DOMAIN-SUFFIX,00cdn.com
@@ -446,7 +446,6 @@ DOMAIN-SUFFIX,sony.com
 DOMAIN-SUFFIX,sonyentertainmentnetwork.com
 DOMAIN-SUFFIX,soso.com
 DOMAIN-SUFFIX,soufunimg.com
-DOMAIN-SUFFIX,speedtest.cn
 DOMAIN-SUFFIX,sspai.com
 DOMAIN-SUFFIX,sssyun.xyz
 DOMAIN-SUFFIX,startssl.com
@@ -586,7 +585,6 @@ DOMAIN-SUFFIX,zjbyte.com
 DOMAIN-SUFFIX,zjcdn.com
 DOMAIN-KEYWORD,baidu
 DOMAIN-KEYWORD,quickconnect
-DOMAIN-KEYWORD,synology
 IP-CIDR,38.207.169.0/24
 IP-CIDR,45.151.135.0/24
 IP-CIDR,114.114.114.114/32
