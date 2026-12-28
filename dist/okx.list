@@ -1,7 +1,7 @@
 # RULEHUB: OKX / Domain
 # behavior: classical
 # sources: meta:geosite/okx.yaml, os:Crypto.txt
-# count: 417
+# count: 418
 
 DOMAIN-SUFFIX,1inch.io
 DOMAIN-SUFFIX,aave.com
@@ -31,6 +31,7 @@ DOMAIN-SUFFIX,billmelater.info
 DOMAIN-SUFFIX,billmelater.net
 DOMAIN-SUFFIX,binanceapi.com
 DOMAIN-SUFFIX,binancecnt.com
+DOMAIN-SUFFIX,binancefuture.com
 DOMAIN-SUFFIX,binanceru.net
 DOMAIN-SUFFIX,bingx.com
 DOMAIN-SUFFIX,bisq.io

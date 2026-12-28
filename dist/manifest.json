@@ -1,8 +1,8 @@
 {
   "base_url": "https://cdn.jsdelivr.net/gh/Ozero-top/rulehub@main/dist",
   "upstreams": {
-    "meta": "a8dc064e04882da27e3fd19c22c4f9498b235c66",
-    "os": "84721944eb33052bba3a47074add499e9f62f8ef",
+    "meta": "339cbd70d827d5461fa04a83a11319a637cb5a87",
+    "os": "2efce32d48ea405915f8bd1fdc86179c2cd7311a",
     "ld": "681d30136e2d9b79fc93d310638cb7eca1e236e9"
   },
   "sets": {
@@ -229,7 +229,7 @@
         "ipv6": 45,
         "total": 594
       },
-      "sha256": "865ff994c9f857da6ef8eaeedec116730c3a4beee4784fb9267e83fc585e0e25",
+      "sha256": "15a0b0925d05553e1efa6e4c958cf299a85085f1bfdf1f223219b9ad21c100a5",
       "sources": [
         "meta:geosite/facebook.yaml",
         "os:Facebook.txt"
@@ -313,13 +313,13 @@
       "file": "dist/okx.list",
       "count": {
         "domain": 0,
-        "suffix": 402,
+        "suffix": 403,
         "keyword": 15,
         "ipv4": 0,
         "ipv6": 0,
-        "total": 417
+        "total": 418
       },
-      "sha256": "2edf9c229ce168cc7e5b4c9159fb8ef346cd8e9a648546b85b1d60e1ff4371be",
+      "sha256": "f9f992a7125210557c9cf61253c07c4b23511e320d71f2e1ba733442b35ed1e4",
       "sources": [
         "meta:geosite/okx.yaml",
         "os:Crypto.txt"
@@ -752,11 +752,11 @@
         "domain": 6,
         "suffix": 112639,
         "keyword": 137,
-        "ipv4": 4136,
+        "ipv4": 4113,
         "ipv6": 1293,
-        "total": 118211
+        "total": 118188
       },
-      "sha256": "399287fc48aeb9ee24feb5ccbd6491fddcca905f936b3f022a1ebbbda020433a",
+      "sha256": "b6a71001dbfcd75dabb6eea31b51f1a8c2cae7ad162258a1bbff20f7a6051840",
       "sources": [
         "meta:geosite/cn.yaml",
         "os:China.txt"
@@ -822,11 +822,11 @@
         "domain": 19,
         "suffix": 833,
         "keyword": 7,
-        "ipv4": 3035,
-        "ipv6": 3628,
-        "total": 7522
+        "ipv4": 3048,
+        "ipv6": 3650,
+        "total": 7557
       },
-      "sha256": "f3666fcbe7432d7c0fae4043d41facd17bdbcc0483e71ee8ebd00a85d78828e3",
+      "sha256": "c39168a49189ce3b4fb60f53a4bbaa495a0adcf85b4fd281e1208c6930ca32bc",
       "sources": [
         "meta:geosite/google.yaml",
         "os:Google.txt"
