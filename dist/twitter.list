@@ -1,8 +1,9 @@
 # RULEHUB: Twitter / Domain
 # behavior: classical
 # sources: meta:geosite/x.yaml, os:Twitter.txt
-# count: 29
+# count: 30
 
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,grok.com
