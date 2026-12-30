@@ -1,8 +1,9 @@
 # RULEHUB: HBO / Domain
 # behavior: classical
 # sources: meta:geosite/hbo.yaml, os:HBO.txt
-# count: 67
+# count: 68
 
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN-SUFFIX,beforeigners.com
 DOMAIN-SUFFIX,brightline.tv
 DOMAIN-SUFFIX,cinemax.com

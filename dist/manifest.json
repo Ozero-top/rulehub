@@ -1,8 +1,8 @@
 {
   "base_url": "https://cdn.jsdelivr.net/gh/Ozero-top/rulehub@main/dist",
   "upstreams": {
-    "meta": "c3dbd7350b5bb4ec507cd13aa0e1d6f0811014e4",
-    "os": "2efce32d48ea405915f8bd1fdc86179c2cd7311a",
+    "meta": "27b4681be210b4c2fcda963c48c5e8e1dfdead32",
+    "os": "5434cc481a4f75e022acfe0bcff358e58879a0bd",
     "ld": "681d30136e2d9b79fc93d310638cb7eca1e236e9"
   },
   "sets": {
@@ -117,13 +117,13 @@
       "file": "dist/gemini.list",
       "count": {
         "domain": 31,
-        "suffix": 33,
+        "suffix": 34,
         "keyword": 3,
         "ipv4": 0,
         "ipv6": 0,
-        "total": 67
+        "total": 68
       },
-      "sha256": "27448e942c7062b17d604d64855aa12e287ec07fce50d7a20788863d71162251",
+      "sha256": "28ceccb047eede238dfa6c8426f652781b4bc3ed280cb19d46232c30630d2347",
       "sources": [
         "meta:geosite/google-gemini.yaml",
         "os:Gemini.txt"
@@ -294,13 +294,13 @@
       "file": "dist/microsoft.list",
       "count": {
         "domain": 17,
-        "suffix": 624,
+        "suffix": 627,
         "keyword": 12,
         "ipv4": 0,
         "ipv6": 0,
-        "total": 653
+        "total": 656
       },
-      "sha256": "ead87fc8eebc3058ba83e07c53ce64f1341d99eb677c146a747038810bc5b2be",
+      "sha256": "1d5817ec90d6bd4fe0f5d1c881f7a35d1ed53094aaaeb80aced42bff70f7aaf6",
       "sources": [
         "meta:geosite/microsoft.yaml",
         "os:Microsoft.txt",
@@ -436,14 +436,14 @@
       "behavior": "classical",
       "file": "dist/hbo.list",
       "count": {
-        "domain": 0,
+        "domain": 1,
         "suffix": 65,
         "keyword": 2,
         "ipv4": 0,
         "ipv6": 0,
-        "total": 67
+        "total": 68
       },
-      "sha256": "63a5a47f9db0471b2391fcc817b51e8cbb84ad7a59e09ced0e50e4a1fefae809",
+      "sha256": "f38c28c19bfac720739c952f8faebd83e2176b533aecc3c49d2dc31538276a0b",
       "sources": [
         "meta:geosite/hbo.yaml",
         "os:HBO.txt"
@@ -609,13 +609,13 @@
       "file": "dist/globe.list",
       "count": {
         "domain": 89,
-        "suffix": 24697,
+        "suffix": 24703,
         "keyword": 392,
         "ipv4": 12,
         "ipv6": 4,
-        "total": 25194
+        "total": 25200
       },
-      "sha256": "230f00d015285d10cbc0fb468cc339bfadf683ed91168391dbf76255a1e690ad",
+      "sha256": "917e52932cfd43522c5b60bd5399d278585af9f8b6e89542b4755b24ba4d2841",
       "sources": [
         "meta:geosite/geolocation-!cn.yaml",
         "os:Proxy.txt"
@@ -626,14 +626,14 @@
       "behavior": "classical",
       "file": "dist/block.list",
       "count": {
-        "domain": 154,
-        "suffix": 1491,
+        "domain": 162,
+        "suffix": 1483,
         "keyword": 7,
         "ipv4": 4,
         "ipv6": 0,
         "total": 1656
       },
-      "sha256": "672c559b805031a5570590715cc925225ea107614da6b42f6118a6ea680a2c30",
+      "sha256": "dd7a5272d10525a22cd70bf3b47f6a17e774fe8c4d75866f7b563b5c3e91ee51",
       "sources": [
         "meta:geosite/category-ads-all.yaml",
         "os:Advertising.txt",
@@ -750,13 +750,13 @@
       "file": "dist/china.list",
       "count": {
         "domain": 6,
-        "suffix": 112639,
+        "suffix": 112654,
         "keyword": 137,
         "ipv4": 4113,
         "ipv6": 1293,
-        "total": 118188
+        "total": 118203
       },
-      "sha256": "b6a71001dbfcd75dabb6eea31b51f1a8c2cae7ad162258a1bbff20f7a6051840",
+      "sha256": "f05aa2f3f4185e1a06c3449e59c4d46321ec9b12e4577befdb2eef9fb0f044d2",
       "sources": [
         "meta:geosite/cn.yaml",
         "os:China.txt"
@@ -820,13 +820,13 @@
       "file": "dist/google.list",
       "count": {
         "domain": 19,
-        "suffix": 847,
+        "suffix": 848,
         "keyword": 7,
         "ipv4": 3048,
         "ipv6": 3650,
-        "total": 7571
+        "total": 7572
       },
-      "sha256": "26c011066e427bc2834523f5ae2998769a45a4a3fe0d4cccd9e1e11016f0a211",
+      "sha256": "be330bdbebc86cdd2ed1976ddbcbe05b93da59d64afba68cae4efdc0e30a0f76",
       "sources": [
         "meta:geosite/google.yaml",
         "os:Google.txt"
