@@ -1,7 +1,7 @@
 {
   "base_url": "https://cdn.jsdelivr.net/gh/Ozero-top/rulehub@main/dist",
   "upstreams": {
-    "meta": "27b4681be210b4c2fcda963c48c5e8e1dfdead32",
+    "meta": "59a27ca9d64050847ac56c25456c8594c549e882",
     "os": "5434cc481a4f75e022acfe0bcff358e58879a0bd",
     "ld": "681d30136e2d9b79fc93d310638cb7eca1e236e9"
   },
@@ -524,13 +524,13 @@
       "file": "dist/blizzard.list",
       "count": {
         "domain": 9,
-        "suffix": 16,
+        "suffix": 17,
         "keyword": 0,
         "ipv4": 0,
         "ipv6": 0,
-        "total": 25
+        "total": 26
       },
-      "sha256": "c68e053517ebe458b5d7d165a35fd0f0ba45dc26ca08570f65eb1a1e302ed0ea",
+      "sha256": "e6f19e846bc277c427f3104b353e5691463166f0a0a886f2d8a0fd1f69aea300",
       "sources": [
         "meta:geosite/blizzard.yaml"
       ]
@@ -609,13 +609,13 @@
       "file": "dist/globe.list",
       "count": {
         "domain": 89,
-        "suffix": 24703,
+        "suffix": 24710,
         "keyword": 392,
         "ipv4": 12,
         "ipv6": 4,
-        "total": 25200
+        "total": 25207
       },
-      "sha256": "917e52932cfd43522c5b60bd5399d278585af9f8b6e89542b4755b24ba4d2841",
+      "sha256": "50dd60e6b66449dcb9df18ef11b35231b74a0af2f98ac1e1d7d21202ab576b3c",
       "sources": [
         "meta:geosite/geolocation-!cn.yaml",
         "os:Proxy.txt"
@@ -627,13 +627,13 @@
       "file": "dist/block.list",
       "count": {
         "domain": 162,
-        "suffix": 1483,
+        "suffix": 1484,
         "keyword": 7,
         "ipv4": 4,
         "ipv6": 0,
-        "total": 1656
+        "total": 1657
       },
-      "sha256": "dd7a5272d10525a22cd70bf3b47f6a17e774fe8c4d75866f7b563b5c3e91ee51",
+      "sha256": "004a0475e1d2e53f5c8c734296782f696fccbd6c06429bf204c874ca349d505c",
       "sources": [
         "meta:geosite/category-ads-all.yaml",
         "os:Advertising.txt",
@@ -770,11 +770,11 @@
         "domain": 0,
         "suffix": 0,
         "keyword": 0,
-        "ipv4": 4111,
-        "ipv6": 1293,
-        "total": 5404
+        "ipv4": 4102,
+        "ipv6": 1305,
+        "total": 5407
       },
-      "sha256": "254a51d9a99f8d5060426eeba867fc2e6abc74e4806cbb640df8791ae284af46",
+      "sha256": "29bab3af2fa8804e31d00182c28de0da8cc12513f16a3b51fc6b565583f85dbf",
       "sources": [
         "meta:geoip/cn.yaml"
       ]
@@ -820,13 +820,13 @@
       "file": "dist/google.list",
       "count": {
         "domain": 19,
-        "suffix": 848,
+        "suffix": 850,
         "keyword": 7,
         "ipv4": 3048,
         "ipv6": 3650,
-        "total": 7572
+        "total": 7574
       },
-      "sha256": "be330bdbebc86cdd2ed1976ddbcbe05b93da59d64afba68cae4efdc0e30a0f76",
+      "sha256": "c94652c297eed67eb80ecfa4d9946fde628a24318faebffa99c4cfde378cacb3",
       "sources": [
         "meta:geosite/google.yaml",
         "os:Google.txt"
@@ -840,11 +840,11 @@
         "domain": 0,
         "suffix": 0,
         "keyword": 0,
-        "ipv4": 3048,
-        "ipv6": 3650,
-        "total": 6698
+        "ipv4": 3036,
+        "ipv6": 3697,
+        "total": 6733
       },
-      "sha256": "4f4c67374f3adfde83d62cb1d75a785de00e220d34175086b51434986c8787cb",
+      "sha256": "13e3f83b335336fd19b8ad36948951f931c1a63f77ec671bd3de6a825a64a242",
       "sources": [
         "meta:geoip/google.yaml"
       ]

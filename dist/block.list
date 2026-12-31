@@ -1,7 +1,7 @@
 # RULEHUB: Block / Domain
 # behavior: classical
 # sources: meta:geosite/category-ads-all.yaml, os:Advertising.txt, os:Tracking.txt
-# count: 1656
+# count: 1657
 
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
@@ -417,6 +417,7 @@ DOMAIN-SUFFIX,adsafeprotected.com
 DOMAIN-SUFFIX,adsage.cn
 DOMAIN-SUFFIX,adsage.com
 DOMAIN-SUFFIX,adsame.com
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adscdn.baidu.com
 DOMAIN-SUFFIX,adsclick.qq.com
 DOMAIN-SUFFIX,adse.wsa.ximalaya.com
