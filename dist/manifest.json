@@ -1,8 +1,8 @@
 {
   "base_url": "https://cdn.jsdelivr.net/gh/Ozero-top/rulehub@main/dist",
   "upstreams": {
-    "meta": "59a27ca9d64050847ac56c25456c8594c549e882",
-    "os": "5434cc481a4f75e022acfe0bcff358e58879a0bd",
+    "meta": "f7d4039bdf0e2f62242dbf6822330e3c05f77df5",
+    "os": "0e2ab0d5833bb412a668c65c53986420f62f5cb8",
     "ld": "681d30136e2d9b79fc93d310638cb7eca1e236e9"
   },
   "sets": {
@@ -750,13 +750,13 @@
       "file": "dist/china.list",
       "count": {
         "domain": 6,
-        "suffix": 112654,
+        "suffix": 112701,
         "keyword": 137,
         "ipv4": 4113,
         "ipv6": 1293,
-        "total": 118203
+        "total": 118250
       },
-      "sha256": "f05aa2f3f4185e1a06c3449e59c4d46321ec9b12e4577befdb2eef9fb0f044d2",
+      "sha256": "4cd59c549537fa7612c5f1cb4694e97fbcd8b4652ce13597a1b55d826a1f6448",
       "sources": [
         "meta:geosite/cn.yaml",
         "os:China.txt"
@@ -785,13 +785,13 @@
       "file": "dist/bank-cn.list",
       "count": {
         "domain": 0,
-        "suffix": 140,
+        "suffix": 148,
         "keyword": 0,
         "ipv4": 0,
         "ipv6": 0,
-        "total": 140
+        "total": 148
       },
-      "sha256": "4b05573b7e5c64ba5ed8091c2be6f1d07a8f249092393c2db58933370ce0ee7c",
+      "sha256": "78b9307a54ec3e52b45f157a66cfd6351f54046493f5022aa1aa3ee69a776029",
       "sources": [
         "meta:geosite/category-bank-cn.yaml"
       ]
