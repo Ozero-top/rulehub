@@ -1,8 +1,8 @@
 {
   "base_url": "https://cdn.jsdelivr.net/gh/Ozero-top/rulehub@main/dist",
   "upstreams": {
-    "meta": "f7d4039bdf0e2f62242dbf6822330e3c05f77df5",
-    "os": "0e2ab0d5833bb412a668c65c53986420f62f5cb8",
+    "meta": "5eb241fc01bb0fcccf8e0d317b7287b534b62309",
+    "os": "d22481cf14f74d37b456a32a7421e3762a224120",
     "ld": "681d30136e2d9b79fc93d310638cb7eca1e236e9"
   },
   "sets": {
